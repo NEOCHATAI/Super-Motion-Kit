@@ -20,7 +20,7 @@ Paste into Claude Code ([same text](GIVE-TO-CLAUDE.md)):
 Set up Super-Motion-Kit for me on this Windows PC.
 
 1. Ask me which folder to install into (it needs several GB of free space) and wait for my answer.
-2. Clone <REPO-URL> into a new folder named Super-Motion-Kit, outside that install folder.
+2. Clone https://github.com/NEOCHATAI/Super-Motion-Kit.git into a new folder named Super-Motion-Kit, outside that install folder.
 3. Read CLAUDE.md, README.md, install.ps1 and install-skills.ps1 from the clone and tell me in a few lines
    what the installer will do. Wait for my go-ahead.
 4. Run it from the clone:

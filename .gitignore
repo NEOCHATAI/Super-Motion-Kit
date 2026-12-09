@@ -1,0 +1,47 @@
+# local settings and installs
+kit.config.json
+.kit-manifest.json
+.venv/
+node_modules/
+third_party/
+.cache/
+.claude/
+projects/
+FINAL VIDEOS/
+sound/packs/
+__pycache__/
+
+# media is never committed (previews and the banner are JPG)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.ogg
+*.m4a
+
+# generated or downloaded by the style scripts
+styles/**/renders/
+styles/**/qa/film/
+styles/**/qa/stills/
+styles/**/FINAL/
+styles/**/assets/photos/
+styles/**/assets/cutouts/
+styles/**/hf/assets/img/
+styles/**/hf/assets/duo/
+styles/**/hf/assets/lib/gsap.min.js
+styles/**/hf/assets/lib/d3-*.min.js
+styles/**/hf/assets/lib/geo-data.js
+styles/**/.hyperframes/
+styles/paper-collage/hf/index.html
+styles/paper-collage/hf/compositions/
+styles/paper-collage/hf/hits.json
+styles/newsroom-explainer/hf/index.html
+styles/newsroom-explainer/hf/compositions/
+styles/newsroom-explainer/hf/hits.json
+styles/swiss-poster/hf/index.html
+styles/clay-3d/engine/vendor/
+styles/clay-3d/assets/geo/
+styles/product-film/public/
+styles/product-film/out/
+styles/product-film/src/fx/Motion.tsx
+styles/product-film/src/fx/Polish.tsx

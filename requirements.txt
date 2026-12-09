@@ -1,0 +1,8 @@
+numpy
+scipy
+soundfile
+librosa
+pillow
+requests
+faster-whisper
+rembg[cpu]

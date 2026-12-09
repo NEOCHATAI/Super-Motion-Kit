@@ -1,0 +1,13 @@
+<!doctype html><html><body style="margin:0;background:#222"><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { frame, setWords, DUR, SHOTS } from "./film.js";
+import { textBoxes } from "./fx.js";
+import { boxes } from "./cel.js";
+const font = new FontFace("Archivo Black", "url(../assets/fonts/ArchivoBlack-Regular.ttf)");
+await font.load(); document.fonts.add(font);
+setWords(await (await fetch("../audio/words.json")).json());
+const cv = document.getElementById("c"), ctx = cv.getContext("2d", { willReadFrequently: false });
+window.DUR = DUR; window.CUTS = SHOTS.map(s => [s[0], s[1]]);
+window.draw = (t, W = 1080, H = 1920, fmt = "image/jpeg") => { if (cv.width !== W) { cv.width = W; cv.height = H; } const i = frame(ctx, t); window.last = { shot: SHOTS[i][0], text: textBoxes.slice(), actors: boxes.actors.slice() }; return fmt ? cv.toDataURL(fmt, 0.94) : null; };
+window.ready = true;
+</script></body></html>

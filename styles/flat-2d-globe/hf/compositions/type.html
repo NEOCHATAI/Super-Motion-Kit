@@ -1,0 +1,102 @@
+<template>
+<style>
+@font-face{font-family:'Archivo Black';src:url('assets/fonts/ArchivoBlack-Regular.ttf') format('truetype');}
+@font-face{font-family:'Space Mono';font-weight:700;src:url('assets/fonts/SpaceMono-Bold.ttf') format('truetype');}
+#type{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#type .blk{position:absolute;left:0;width:1080px;display:flex;flex-direction:column;align-items:center;text-align:center}
+#type .j{will-change:transform,opacity}
+#type .slam{font-family:'Archivo Black',sans-serif;color:#F6F1E7;text-transform:uppercase;line-height:.95;letter-spacing:-.01em;text-shadow:6px 8px 0 rgba(5,10,30,.45)}
+#type .y{color:#FFD23F}
+#type .chip{display:inline-block;font-family:'Space Mono',monospace;font-weight:700;background:#FFD23F;color:#0E1636;border-radius:22px;padding:14px 30px 10px;box-shadow:8px 10px 0 rgba(5,10,30,.45);white-space:nowrap}
+#type .cchip{display:inline-block;font-family:'Archivo Black',sans-serif;background:#FF6B4A;color:#F6F1E7;border-radius:26px;padding:12px 40px 6px;box-shadow:8px 10px 0 rgba(120,30,15,.6);white-space:nowrap;text-transform:uppercase}
+#type .src{font-family:'Space Mono',monospace;font-weight:700;color:#9DB2E0;font-size:26px;letter-spacing:1px;margin-top:14px;text-transform:uppercase}
+</style>
+<div id="type" data-composition-id="type" data-width="1080" data-height="1920" data-duration="55.6" data-layout-allow-overlap>
+  <!-- HOOK (frame 0 = thumbnail) -->
+  <div id="t-8b" class="blk" style="top:300px"><div id="t-8b-j" class="j slam" style="font-size:132px">8 BILLION<br><span class="y">PEOPLE</span></div></div>
+  <div id="t-1c" class="blk" style="top:585px"><div id="t-1c-j" class="j cchip" style="font-size:96px">1 CITY</div></div>
+  <div id="t-tx" class="blk" style="top:1150px"><div id="t-tx-j" class="j chip" style="font-size:44px">≈ THE SIZE OF TEXAS</div></div>
+  <!-- NYC -->
+  <div id="t-ny" class="blk" style="top:300px"><div id="t-ny-j" class="j chip" style="font-size:40px">NEW YORK CITY · 1 km²</div></div>
+  <div id="t-nyn" class="blk" style="top:380px"><div id="t-nyn-j" class="j" style="display:flex;flex-direction:column;align-items:center"><div class="slam" style="font-size:120px"><span id="t-nyn-v">0</span><span class="y" style="font-size:72px;text-transform:none"> /km²</span></div><div id="t-nys" class="src">1 dot = 30 people · US Census 2020</div></div></div>
+  <div id="t-cp" class="blk" style="top:330px"><div id="t-cp-j" class="j slam" style="font-size:92px">COPY × <span class="y">8.2 BILLION</span></div></div>
+  <div id="t-tx2" class="blk" style="top:330px"><div id="t-tx2-j" class="j" style="display:flex;flex-direction:column;align-items:center"><div class="slam" style="font-size:96px">725,000 km²</div><div class="src">≈ Texas (696,000 km²) · UN WPP 2024</div></div></div>
+  <!-- EMPTY / Canada / Australia -->
+  <div id="t-em" class="blk" style="top:330px"><div id="t-em-j" class="j slam" style="font-size:170px">EMPTY.</div></div>
+  <div id="t-ca" class="blk" style="top:360px"><div id="t-ca-j" class="j chip" style="font-size:52px">CANADA: 0 PEOPLE</div></div>
+  <div id="t-au" class="blk" style="top:360px"><div id="t-au-j" class="j chip" style="font-size:48px">AUSTRALIA: KANGAROOS ONLY</div></div>
+  <!-- Paris -->
+  <div id="t-pa" class="blk" style="top:300px"><div id="t-pa-j" class="j chip" style="font-size:44px">LIVE LIKE PARIS</div></div>
+  <div id="t-pan" class="blk" style="top:380px"><div id="t-pan-j" class="j" style="display:flex;flex-direction:column;align-items:center"><div class="slam" style="font-size:120px"><span id="t-pan-v">11,314</span><span class="y" style="font-size:72px;text-transform:none"> /km²</span></div><div class="src">INSEE 2023</div></div></div>
+  <div id="t-cal" class="blk" style="top:330px"><div id="t-cal-j" class="j" style="display:flex;flex-direction:column;align-items:center"><div class="slam" style="font-size:118px">≈ CALIFORNIA</div><div class="src">411,000 km² vs 424,000 km²</div></div></div>
+  <!-- Manila -->
+  <div id="t-ma" class="blk" style="top:300px"><div id="t-ma-j" class="j chip" style="font-size:44px">PACK IN LIKE MANILA</div></div>
+  <div id="t-man" class="blk" style="top:380px"><div id="t-man-j" class="j" style="display:flex;flex-direction:column;align-items:center"><div class="slam" style="font-size:120px">≈ <span id="t-man-v">19,960</span><span class="y" style="font-size:72px;text-transform:none"> /km²</span></div><div class="src">PSA census, rounded</div></div></div>
+  <div id="t-wa" class="blk" style="top:320px"><div id="t-wa-j" class="j slam" style="font-size:104px">≈ WASHINGTON<br>STATE</div></div>
+  <!-- Kowloon -->
+  <div id="t-kw" class="blk" style="top:330px"><div id="t-kw-j" class="j chip" style="font-size:40px">KOWLOON WALLED CITY · 1987</div></div>
+  <div id="t-kwn" class="blk" style="top:420px"><div id="t-kwn-j" class="j" style="display:flex;flex-direction:column;align-items:center"><div class="slam" style="font-size:120px">1,255,000<span class="y" style="font-size:72px;text-transform:none"> /km²</span></div><div class="src">33,000 people on 2.6 hectares</div></div></div>
+  <div id="t-de1" class="blk" style="top:360px"><div id="t-de1-j" class="j chip" style="font-size:50px">≈ DELAWARE</div></div>
+  <div id="t-de" class="blk" style="top:300px"><div id="t-de-j" class="j" style="display:flex;flex-direction:column;align-items:center"><div class="slam" style="font-size:176px">DELAWARE.</div><div id="t-des" class="src" style="font-size:34px;color:#F6F1E7">all 8 billion · ≈ 6,500 km²</div></div></div>
+  <!-- land grid -->
+  <div id="t-gl" class="blk" style="top:330px"><div id="t-gl-j" class="j" style="display:flex;flex-direction:column;align-items:center"><div class="slam" style="font-size:84px">ALL LAND<br>ON EARTH</div><div class="src">1 square = 1% · ~130 million km² · OWID/FAO</div></div></div>
+  <div id="t-g1" class="blk" style="top:620px"><div id="t-g1-j" class="j cchip" style="font-size:52px">TEXAS CITY = 0.56%</div></div>
+  <div id="t-g2" class="blk" style="top:620px"><div id="t-g2-j" class="j chip" style="font-size:48px;background:#E7C04A">FARMS ≈ 37% OF ALL LAND</div></div>
+  <!-- lesson -->
+  <div id="t-l1" class="blk" style="top:340px"><div id="t-l1-j" class="j slam" style="font-size:120px">NOT OUT<br>OF ROOM.</div></div>
+  <div id="t-l2" class="blk" style="top:320px"><div id="t-l2-j" class="j slam" style="font-size:84px">OUT OF ROOM<br>WHERE EVERYONE<br><span id="t-l2-w" style="display:inline-block">WANTS</span> TO LIVE.</div></div>
+</div>
+<script>
+(function(){
+  const tl = gsap.timeline({ paused: true });
+  const all = ['#t-8b-j','#t-1c-j','#t-tx-j','#t-ny-j','#t-nyn-j','#t-cp-j','#t-tx2-j','#t-em-j','#t-ca-j','#t-au-j','#t-pa-j','#t-pan-j','#t-cal-j','#t-ma-j','#t-man-j','#t-wa-j','#t-kw-j','#t-kwn-j','#t-de1-j','#t-de-j','#t-gl-j','#t-g1-j','#t-g2-j','#t-l1-j','#t-l2-j'];
+  const keep0 = ['#t-8b-j','#t-1c-j'];
+  all.forEach(s => { if (!keep0.includes(s)) tl.set(s, { opacity: 0 }, 0); });
+  const slam = (s, t, from = 1.6) => tl.fromTo(s, { opacity: 0, scale: from, rotation: -4 }, { opacity: 1, scale: 1, rotation: 0, duration: .32, ease: 'back.out(2.6)', immediateRender: false }, t);
+  const pop = (s, t) => tl.fromTo(s, { opacity: 0, scale: .3, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: .38, ease: 'back.out(2.8)', immediateRender: false }, t);
+  const out = (s, t) => tl.to(s, { opacity: 0, scale: .7, y: -30, duration: .2, ease: 'power2.in' }, t);
+  const count = (id, t, d, a, b, fmt = v => Math.round(v).toLocaleString('en-US')) => {
+    const o = { v: a }; tl.set(id, { textContent: fmt(a) }, 0);
+    tl.to(o, { v: b, duration: d, ease: 'power2.out', onUpdate: () => { document.querySelector(id).textContent = fmt(o.v); } }, t);
+  };
+  const breathe = (s, a, b) => tl.fromTo(s, { scale: 1 }, { scale: 1.04, duration: b - a, ease: 'sine.inOut', immediateRender: false }, a);
+  // hook: landed on frame 0, keeps breathing
+  breathe('#t-8b-j', 0, 4.7);
+  tl.fromTo('#t-1c-j', { scale: 1 }, { scale: 1.18, duration: .14, ease: 'power2.out', yoyo: true, repeat: 1, immediateRender: false }, 2.04);
+  pop('#t-tx-j', 4.16);
+  out('#t-8b-j', 4.9); out('#t-1c-j', 4.95); out('#t-tx-j', 5.05);
+  // NYC
+  pop('#t-ny-j', 6.2); pop('#t-nyn-j', 7.05); count('#t-nyn-v', 7.1, .96, 0, 11314);
+  out('#t-ny-j', 10.1); out('#t-nyn-j', 10.15);
+  slam('#t-cp-j', 10.4); out('#t-cp-j', 11.45);
+  slam('#t-tx2-j', 11.6); out('#t-tx2-j', 12.55);
+  // empty / Canada / Australia
+  slam('#t-em-j', 15.16, 2); out('#t-em-j', 15.85);
+  pop('#t-ca-j', 16.62); out('#t-ca-j', 17.4);
+  pop('#t-au-j', 18.62); out('#t-au-j', 19.55);
+  // Paris -> California
+  pop('#t-pa-j', 20.32); pop('#t-pan-j', 21.1); count('#t-pan-v', 21.14, .8, 11314, 19960);
+  out('#t-pa-j', 23.15); out('#t-pan-j', 23.2);
+  slam('#t-cal-j', 24.4); out('#t-cal-j', 25.75);
+  // Manila -> Washington
+  pop('#t-ma-j', 25.94); pop('#t-man-j', 28.78); count('#t-man-v', 28.82, .7, 19960, 45000);
+  out('#t-ma-j', 30.15); out('#t-man-j', 30.2);
+  slam('#t-wa-j', 31.1); out('#t-wa-j', 31.85);
+  // Kowloon -> Delaware
+  pop('#t-kw-j', 33.76); slam('#t-kwn-j', 35.52, 1.9);
+  out('#t-kw-j', 37.4); out('#t-kwn-j', 37.45);
+  pop('#t-de1-j', 38.9); out('#t-de1-j', 40.25);
+  slam('#t-de-j', 40.5, 2.2); out('#t-de-j', 41.15);
+  // land grid
+  pop('#t-gl-j', 41.3); pop('#t-g1-j', 43.1); out('#t-g1-j', 46.1); pop('#t-g2-j', 46.32);
+  out('#t-gl-j', 48.5); out('#t-g2-j', 48.55);
+  // lesson
+  slam('#t-l1-j', 50.76); out('#t-l1-j', 51.85);
+  slam('#t-l2-j', 52.04, 1.3);
+  tl.fromTo('#t-l2-w', { color: '#F6F1E7' }, { color: '#FFD23F', duration: .15, immediateRender: false }, 53.22);
+  tl.fromTo('#t-l2-w', { scale: 1 }, { scale: 1.15, duration: .15, yoyo: true, repeat: 1, ease: 'power2.out', immediateRender: false }, 53.22);
+  tl.set({}, {}, 55.6);
+  window.__timelines["type"] = tl;
+})();
+</script>
+</template>

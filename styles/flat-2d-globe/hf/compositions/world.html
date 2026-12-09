@@ -1,0 +1,20 @@
+<template>
+<style>
+#world{position:absolute;inset:0;overflow:hidden}
+#world canvas{position:absolute;left:0;top:0;width:1080px;height:1920px}
+</style>
+<div id="world" data-composition-id="world" data-width="1080" data-height="1920" data-duration="55.6">
+  <canvas id="world-cv" width="1080" height="1920"></canvas>
+</div>
+<script>
+(function(){
+  const cv = document.getElementById('world-cv');
+  WORLD.mount(cv);
+  const D = 55.6, clock = { t: 0 };
+  const tl = gsap.timeline({ paused: true });
+  tl.to(clock, { t: D, duration: D, ease: 'none', onUpdate: () => WORLD.render(clock.t) }, 0);
+  WORLD.render(0);
+  window.__timelines["world"] = tl;
+})();
+</script>
+</template>

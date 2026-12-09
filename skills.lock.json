@@ -1,0 +1,27 @@
+{
+  "note": "Third-party skills, fetched from their own repositories at these exact commits. Nothing here is copied into this repository. nc = has non-commercial parts.",
+  "repos": [
+    {"name": "video-shotcraft", "url": "https://github.com/Vincentwei1021/video-shotcraft.git", "commit": "4f563b92a0faa6d401ed67249c369609cc304c60", "licence": "Apache-2.0", "nc": false,
+     "skills": {"video-shotcraft": "."}},
+    {"name": "claude-animated-shorts", "url": "https://github.com/mromidev/claude-animated-shorts.git", "commit": "e3b817b6afc6cd413466d43f11ba31209e034bbf", "licence": "MIT (code and docs); its reference frames are other creators' videos, study only", "nc": false,
+     "skills": {"cartoon-3d-short": "."}},
+    {"name": "lemo-opuscar", "url": "https://github.com/lemomo-ai/lemo-opuscar.git", "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532", "licence": "Code MIT; guides and prompts CC BY-NC 4.0 (its licence says films you make are yours, commercial included)", "nc": true,
+     "skills": {"lemo-opuscar": "plugin/skills/lemo-opuscar"}},
+    {"name": "pixelfx", "url": "https://github.com/patch-gg/pixelfx.git", "commit": "5294518ce7c72e48b6100a744596e0acf57f2826", "licence": "MIT (the font in gallery/fonts is not covered)", "nc": false,
+     "skills": {"pixelfx": "skills/pixelfx"}},
+    {"name": "cinematic-skills", "url": "https://github.com/AustinZ21/cinematic-skills.git", "commit": "0e5b3fe575740cd022d9ffdec7b7568684c885a5", "licence": "MIT", "nc": false,
+     "skills": {"shot-director": "skills/shot-director", "still-to-film": "skills/still-to-film"}},
+    {"name": "claude-video", "url": "https://github.com/bradautomates/claude-video.git", "commit": "03ceb42f7fa2c4439aca01752118044baabffb8f", "licence": "MIT (use its local engine; the cloud engine uploads your video to a third party)", "nc": false,
+     "skills": {"watch": "skills/watch"}},
+    {"name": "rea-video", "url": "https://github.com/JuneYaooo/rea-video.git", "commit": "c02a5b71758c57a59cab84f9803d0121a201591e", "licence": "Apache-2.0", "nc": false,
+     "skills": {"rea-video": "skills/rea-video"}},
+    {"name": "threejs-skills", "url": "https://github.com/CloudAI-X/threejs-skills.git", "commit": "0e181866f095b5f06d005133876e926515390d95", "licence": "MIT", "nc": false,
+     "skills": {"threejs-animation": "skills/threejs-animation", "threejs-asset-pipeline": "skills/threejs-asset-pipeline", "threejs-fundamentals": "skills/threejs-fundamentals", "threejs-geometry": "skills/threejs-geometry", "threejs-interaction": "skills/threejs-interaction", "threejs-lighting": "skills/threejs-lighting", "threejs-loaders": "skills/threejs-loaders", "threejs-materials": "skills/threejs-materials", "threejs-performance": "skills/threejs-performance", "threejs-postprocessing": "skills/threejs-postprocessing", "threejs-react-three-fiber": "skills/threejs-react-three-fiber", "threejs-shaders": "skills/threejs-shaders", "threejs-textures": "skills/threejs-textures"}},
+    {"name": "hyperframes", "url": "https://github.com/heygen-com/hyperframes.git", "commit": "c3d25a41f11bfb2543c483349df04a78d8b60806", "licence": "Apache-2.0 (v0.9.79; reverse-any-video and style-sampling need a paid HyperFrames plan)", "nc": false, "sparse": "skills",
+     "skills": {"hyperframes": "skills/hyperframes", "hyperframes-cli": "skills/hyperframes-cli", "hyperframes-registry": "skills/hyperframes-registry", "media-use": "skills/media-use", "reverse-any-video": "skills/reverse-any-video", "style-sampling": "skills/style-sampling"}},
+    {"name": "hyperframes-earlier", "url": "https://github.com/heygen-com/hyperframes.git", "commit": "6f76b306751fdab465d9c6702228b119edd8ce30", "licence": "Apache-2.0", "nc": false, "sparse": "skills",
+     "skills": {"general-video": "skills/general-video", "product-launch-video": "skills/product-launch-video", "hyperframes-animation": "skills/hyperframes-animation", "hyperframes-audio": "skills/hyperframes-audio", "hyperframes-core": "skills/hyperframes-core", "hyperframes-creative": "skills/hyperframes-creative", "hyperframes-keyframes": "skills/hyperframes-keyframes", "hyperframes-studio": "skills/hyperframes-studio"}},
+    {"name": "ACE-Step-1.5", "url": "https://github.com/ACE-Music/ACE-Step-1.5.git", "commit": "ca1e85fe9430179831e6bc6be790c332190a3866", "licence": "MIT (music model used by the ace-music skill; weights are a separate manual download)", "nc": false,
+     "skills": {}}
+  ]
+}

@@ -2,6 +2,7 @@
   "KIT_SFX_DIR": "sound/packs",
   "KIT_CACHE_DIR": ".cache",
   "KIT_ACE_STEP_DIR": "third_party/ACE-Step-1.5",
+  "KIT_REMOTION_TMP": "",
   "KIT_FINAL_DIR": "FINAL VIDEOS",
   "KIT_CHROME": "",
   "VOICESTUDIO_CLI": "",

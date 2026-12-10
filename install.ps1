@@ -169,6 +169,10 @@ if (-not $SkipDeps) {
             & npx playwright install chromium
             if ($LASTEXITCODE -ne 0) { $problems.Add('The headless browser did not install: npx playwright install chromium') }
             & node tools\vendor_libs.mjs
+            foreach ($v in 'retro-web-desktop', 'split-flap-board', 'iso-data-map') {
+                & node (Join-Path 'styles' (Join-Path $v 'vendor.mjs'))
+                if ($LASTEXITCODE -ne 0) { $problems.Add("styles/$v/vendor.mjs failed (it copies GSAP or three.js into the style).") }
+            }
         }
         Pop-Location
         if ($WithProductFilm) {
@@ -187,7 +191,7 @@ $todo.Add('ElevenLabs (narration): create your own account, add the ElevenLabs p
 $todo.Add('Sound effects: download the free packs listed in sound\SOURCES.md and unzip them into sound\packs. Read each licence.')
 $todo.Add('Music (optional, NVIDIA GPU with 8 GB): cd third_party\ACE-Step-1.5 ; uv sync ; uv run acestep-download ; uv run acestep-download --model acestep-5Hz-lm-0.6B --skip-main   (more than 10 GB)')
 $todo.Add('First use also downloads: the Whisper speech model (word timings) and a cut-out model (photo styles). HyperFrames is fetched by npx the first time you render.')
-$todo.Add('Local narrator (optional): install VoiceStudio yourself, design your own voice, put its CLI path and voice id in kit.config.json. Check the engine MODEL licence.')
+$todo.Add('Local narrator (the free voice): install VoiceStudio yourself (tested: v0.5.10, https://github.com/VoiceStudio-Labs/VoiceStudio/releases/tag/v0.5.10), open its Model Catalogue and accept the model licences YOURSELF, then follow narrator\README.md (it ranks the 10 voices closest to ours for you). Some models are non-commercial: see LICENSES.md.')
 if (-not $WithProductFilm) { $todo.Add('Product film (optional): read https://www.remotion.dev/license then run install.ps1 again with -WithProductFilm.') }
 $todo.Add('Licences: read LICENSES.md. Some skills and models are non-commercial.')
 

@@ -1,0 +1,5 @@
+Bed for the example film (generated with the ace-music skill, ACE-Step 1.5, MIT). Make your own; never ship the audio.
+
+python skills/ace-music/gen.py "instrumental playful bouncy cartoon underscore, plucked ukulele and pizzicato strings, glockenspiel accents, soft hand claps and light brushed snare, upbeat steady groove from the first bar, warm clean studio recording, whimsical comedy, no vocals, no breakdown, no stops" --duration 64 --bpm 112 --seed 15 --batch 3 --out audio/music/bed.wav
+
+Duration = the film plus 10 s. Pick one of the three seeds by ear and rename it bed.wav. Check it with audio/bed_check.py (per-second level, any cut-out, spectral share in the voice band).

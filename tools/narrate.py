@@ -6,7 +6,8 @@ usage:  python narrate.py <folder> --voice <your voice id> [--engine voxcpm2] [-
 Writes <folder>/voice.wav, timeline.json, picks.txt. Force a take with <folder>/picks.json {"p01": "p01_2"}.
 
 Settings (environment or kit.config.json): VOICESTUDIO_CLI (path to voicestudio.exe), VOICESTUDIO_VOICE_ID,
-VOICESTUDIO_REF (a clip of your locked voice; without it takes are compared with each other), VOICESTUDIO_URL.
+VOICESTUDIO_REF (a clip of your locked voice; without it takes are compared with each other), VOICESTUDIO_URL,
+VOICESTUDIO_ENGINE (voxcpm2 by default; narrator/shortlist.py --pick writes the engine your chosen voice was scored on).
 
 Rules: use only a voice you own (design one, then lock it as a clone of your own design). Never clone a real
 person or a stock voice. Avoid two or three word phrases: a cloned voice wanders on very short lines.
@@ -174,7 +175,7 @@ if __name__ == "__main__":
     if len(sys.argv) < 2 or not VOICE_ID:
         raise SystemExit("usage: python narrate.py <folder> --voice <your voice id> (or set VOICESTUDIO_VOICE_ID)")
     folder = sys.argv[1]
-    engine = arg("--engine", "voxcpm2")
+    engine = arg("--engine", kitconfig.get("VOICESTUDIO_ENGINE", "voxcpm2"))
     lines = json.load(open(os.path.join(folder, "lines.json"), encoding="utf-8"))
     generate(folder, lines, engine)
     assemble(folder, lines)

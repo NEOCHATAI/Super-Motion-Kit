@@ -1,0 +1,30 @@
+Same house, two posts. Which one gets sent?
+
+Post A opens wide, with a spec-sheet caption.
+
+Post B opens on one detail, and sounds like a person.
+
+Pick the one you'd send to a friend. You have three seconds.
+
+My pick is B. Here's why, in three steps you can copy.
+
+Step one: open on the thing a buyer would point at.
+
+Here, the stone fireplace, not the wide shot.
+
+Step two: write the caption like a text to a friend.
+
+Skip the spec sheet, and say what you'd say out loud.
+
+Step three: write it for one person.
+
+Picture the friend who'd love this house.
+
+Instagram's head, Adam Mosseri, says sends are one of the biggest signals they use in ranking.
+
+His advice: make something people would want to send to a friend.
+
+At [Brand], we build reels, AI video and carousels from your listing photos. You film nothing.
+
+Same house, one detail, and a post worth sending.
+(One phrase per paragraph = one narrate.py phrase; see voice/lines.json for the pauses, including the 3.0 s silence after "You have three seconds." "[Brand]" stands for your brand name; the shipped timings use the word "Brand". The ranking claim and the quote were read on 2026-12-09: re-check them before you reuse this script.)

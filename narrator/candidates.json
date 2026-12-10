@@ -1,0 +1,113 @@
+{
+  "about": "Ten narrator candidates for shortlist.py. Every voice is DESIGNED from a text description (never a recording of a real person), then locked as a clone of the best design take. VoiceStudio's design vocabulary is fixed (gender, age, pitch, English accent, whisper), so the description is a comma list of those words; extra adjectives such as 'warm' are not understood and are dropped. The variety comes from the attribute mix and from which engine designs and which engine speaks.",
+  "test_paragraph": "What if your house got a little bigger every time someone looked at it? On day one, nobody notices. By Friday, the mailman is asking questions. By next month, you have a second hallway, and you did not ask for one. Here's the catch: it only grows when you're watching. So you stop looking, and the house sulks. Honestly, the worst part is the heating bill. Because a house that big does not care about your budget, it only cares about being seen.",
+  "design_reference_text": "Here is a small thing most people never notice. Every house keeps a record. Paint, floors, a back door that sticks in July. If you know where to look, it tells you who lived there, and what they cared about.",
+  "licence_codes": {
+    "A": "Apache-2.0 weights: fine for organic posts and ads (VoiceStudio lists the licence but has not itself reviewed it, see narrator/README.md)",
+    "NC": "CC BY-NC weights (OmniVoice): organic posts only, not ads or client work",
+    "NC-ref": "Speaks with an Apache-2.0 engine but the reference clip was made by OmniVoice (non-commercial); VoiceStudio lists output terms as unknown, so treat as organic only"
+  },
+  "candidates": [
+    {
+      "id": "us-mid-moderate-vox",
+      "description": "male, middle-aged, moderate pitch, american accent",
+      "design_engine": "voxcpm2",
+      "speak_engine": "voxcpm2",
+      "licence": "A",
+      "intent": "closest design to our narrator on the engine we can use for ads: American middle-aged man, mid pitch"
+    },
+    {
+      "id": "us-mid-moderate-cosy",
+      "description": "male, middle-aged, moderate pitch, american accent",
+      "design_engine": "voxcpm2",
+      "speak_engine": "cosyvoice",
+      "licence": "A",
+      "intent": "same design, spoken by CosyVoice 3 (Apache-2.0), the other licence-clean engine from our blind test, where the maker preferred OmniVoice"
+    },
+    {
+      "id": "us-mid-moderate-omni",
+      "description": "male, middle-aged, moderate pitch, american accent",
+      "design_engine": "omnivoice",
+      "speak_engine": "omnivoice",
+      "licence": "NC",
+      "intent": "the recipe our locked narrator came from (designed and spoken by OmniVoice); organic posts only"
+    },
+    {
+      "id": "us-mid-high-vox",
+      "description": "male, middle-aged, high pitch, american accent",
+      "design_engine": "voxcpm2",
+      "speak_engine": "voxcpm2",
+      "licence": "A",
+      "intent": "a brighter, lighter American host; useful if the moderate designs land too dark"
+    },
+    {
+      "id": "us-young-moderate-vox",
+      "description": "male, young adult, moderate pitch, american accent",
+      "design_engine": "voxcpm2",
+      "speak_engine": "voxcpm2",
+      "licence": "A",
+      "intent": "younger, more energetic friend-telling-a-story read"
+    },
+    {
+      "id": "us-young-moderate-omni",
+      "description": "male, young adult, moderate pitch, american accent",
+      "design_engine": "omnivoice",
+      "speak_engine": "omnivoice",
+      "licence": "NC",
+      "intent": "younger American host on OmniVoice; organic posts only"
+    },
+    {
+      "id": "ca-mid-moderate-vox",
+      "description": "male, middle-aged, moderate pitch, canadian accent",
+      "design_engine": "voxcpm2",
+      "speak_engine": "voxcpm2",
+      "licence": "A",
+      "intent": "neutral North American with a softer edge; the nearest accent to ours"
+    },
+    {
+      "id": "us-elderly-moderate-vox",
+      "description": "male, elderly, moderate pitch, american accent",
+      "design_engine": "voxcpm2",
+      "speak_engine": "voxcpm2",
+      "licence": "A",
+      "intent": "grandfather-telling-a-story read; slower, for calm what-if stories"
+    },
+    {
+      "id": "gb-mid-moderate-vox",
+      "description": "male, middle-aged, moderate pitch, british accent",
+      "design_engine": "voxcpm2",
+      "speak_engine": "voxcpm2",
+      "licence": "A",
+      "intent": "documentary-style British narrator at mid pitch (the earlier British design was deep and was not chosen)"
+    },
+    {
+      "id": "us-mid-moderate-omniref-vox",
+      "description": "male, middle-aged, moderate pitch, american accent",
+      "design_engine": "omnivoice",
+      "speak_engine": "voxcpm2",
+      "licence": "NC-ref",
+      "intent": "designed on OmniVoice like ours, then spoken by VoxCPM2 (the maker found it clear in a side-by-side); organic posts only until the reference-clip terms are clear"
+    }
+  ],
+  "tried_not_chosen": [
+    {
+      "id": "new-voice-A",
+      "description": "male, middle-aged, low pitch, american accent",
+      "engine": "voxcpm2",
+      "measured_median_pitch_hz": 106,
+      "note": "owner rejected; far deeper than the 163 Hz target. Do not propose again."
+    },
+    {
+      "id": "new-voice-B",
+      "description": "male, middle-aged, very low pitch, american accent",
+      "engine": "voxcpm2",
+      "note": "owner rejected; deeper still. Do not propose again."
+    },
+    {
+      "id": "new-voice-C",
+      "description": "male, middle-aged, low pitch, british accent",
+      "engine": "voxcpm2",
+      "note": "owner rejected. Do not propose again."
+    }
+  ]
+}

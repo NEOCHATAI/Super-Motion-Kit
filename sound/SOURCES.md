@@ -1,6 +1,6 @@
 # Sound sources
 
-No audio files are stored in this repository. Download packs yourself, read the licence that comes with each, and unzip into `sound/packs/` (or set `KIT_SFX_DIR`) so the paths look like this:
+No sound-effect packs are stored in this repository (the only audio in it is the demo film's own ACE-Step music and CC0 foley under `docs/demo/`, with no voice). Download packs yourself, read the licence that comes with each, and unzip into `sound/packs/` (or set `KIT_SFX_DIR`) so the paths look like this:
 
 ```
 sound/packs/
@@ -10,9 +10,9 @@ sound/packs/
   kenney-ui-audio/Audio/*.ogg
   kenney-digital-audio/Audio/*.ogg
   kenney-music-jingles/Audio/Hit jingles/*.ogg
-  oga-owlish-sound-effects/Paper/*.wav
+  oga-owlish-sound-effects/Paper/*.wav  (also Human/, Impacts/, Ambience/ and the "clickety clips" pack)
   oga-unicae-keyboard/Single Keys/*.wav
-  mixkit/swoosh/  mixkit/pop/  mixkit/notification/
+  mixkit/swoosh/  mixkit/pop/  mixkit/notification/  mixkit/whoosh/  mixkit/impact/  mixkit/riser/  mixkit/transition/  mixkit/bubble/  mixkit/magic/
 ```
 
 | Pack | Licence | Get it | Used by |
@@ -23,7 +23,7 @@ sound/packs/
 | Kenney UI Audio | CC0 | https://kenney.nl/assets/ui-audio | globe |
 | Kenney Digital Audio | CC0 | https://kenney.nl/assets/digital-audio | globe |
 | Kenney Music Jingles | CC0 | https://kenney.nl/assets/music-jingles | globe, hand-drawn |
-| Owlish sound effects pack | CC0 as listed when we got it | search https://opengameart.org | newsroom |
+| Owlish sound effects pack | CC0 as listed when we got it | search https://opengameart.org | newsroom, phone styles |
 | Keyboard sounds by unicae | CC0 as listed when we got it | search https://opengameart.org | newsroom |
 | Mixkit sound effects | Mixkit free licence (use in your films, no redistribution) | https://mixkit.co/free-sound-effects/ and https://mixkit.co/license/#sfxFree | newsroom |
 

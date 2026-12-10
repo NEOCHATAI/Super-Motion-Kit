@@ -1,0 +1,1 @@
+{ "name": "hf", "private": true, "type": "module", "scripts": { "check": "npx --yes hyperframes@0.10.25 check", "render": "npx --yes hyperframes@0.10.25 render" } }

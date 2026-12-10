@@ -1,0 +1,49 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:"Manrope";src:url("../assets/fonts/Manrope-VF.ttf");font-weight:200 800}
+@font-face{font-family:"SpaceMono";src:url("../assets/fonts/SpaceMono-Bold.ttf");font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0A1A2A}
+#stage{position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden}
+.bg{position:absolute;inset:0}
+#bgNight{background:
+   radial-gradient(1100px 900px at 50% 46%, rgba(70,150,190,.32), rgba(0,0,0,0) 70%),
+   radial-gradient(900px 700px at 80% 8%, rgba(255,178,36,.10), rgba(0,0,0,0) 70%),
+   linear-gradient(180deg,#081522 0%,#0E2A40 48%,#12395A 100%);}
+#bgDusk{background:linear-gradient(180deg,#1B1740 0%,#4B2F6B 38%,#C0587A 70%,#FF9B5E 100%);opacity:0}
+#bgDay{background:linear-gradient(180deg,#2D6AA0 0%,#5FA3D6 34%,#A9D1EA 52%,#DCEEF8 60%,#C9E3F3 100%);opacity:0}
+#lattice{position:absolute;inset:0;opacity:.35}
+canvas#gl{position:absolute;inset:0;width:1080px;height:1920px}
+.tilt{position:absolute;left:0;right:0;pointer-events:none}
+#tiltTop{top:0;height:330px;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.0) 100%);-webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,0) 100%)}
+#tiltBot{bottom:0;height:520px;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);mask-image:linear-gradient(0deg,#000 0%,rgba(0,0,0,0) 100%);-webkit-mask-image:linear-gradient(0deg,#000 0%,rgba(0,0,0,0) 100%)}
+#scrim{position:absolute;left:0;right:0;top:0;height:960px;background:linear-gradient(180deg,rgba(7,19,32,.97) 0%,rgba(7,19,32,.95) 560px,rgba(7,19,32,.55) 780px,rgba(7,19,32,0) 960px);pointer-events:none}
+#ov{position:absolute;inset:0;font-family:"Manrope",sans-serif;color:#fff}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 52%,rgba(0,0,0,0) 55%,rgba(2,8,16,.55) 100%);pointer-events:none}
+.grain{position:absolute;inset:0;opacity:.10;mix-blend-mode:overlay;pointer-events:none}
+.abs{position:absolute}
+.mono{font-family:"SpaceMono",monospace;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.big{font-weight:800;letter-spacing:-.04em;line-height:.86}
+.amber{color:#FFB224}.teal{color:#25C2B0}
+.pill{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:800}
+.card{position:absolute;border-radius:28px;background:linear-gradient(180deg,rgba(18,48,72,.95),rgba(10,28,44,.95));border:2px solid rgba(160,205,235,.28);box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.12)}
+.pin{position:absolute;left:0;top:0;white-space:nowrap}
+.pin .dot{position:absolute;width:20px;height:20px;border-radius:50%;background:#0F2233;border:5px solid #fff;transform:translate(-50%,-50%);box-shadow:0 0 0 6px rgba(255,255,255,.18)}
+.pin .ln{position:absolute;background:#fff;opacity:.9}
+.lbl{background:rgba(8,22,36,.90);padding:12px 20px 14px;border-radius:18px;border:1.5px solid rgba(160,205,235,.25);box-shadow:0 10px 30px rgba(0,0,0,.35);position:absolute}
+.lbl .t{font-family:"SpaceMono";font-weight:700;font-size:25px;letter-spacing:.1em;text-transform:uppercase;color:#BFE3FA}
+.lbl .v{font-weight:800;font-size:76px;letter-spacing:-.03em;line-height:1;margin-top:4px}
+.lbl .s{font-weight:600;font-size:28px;color:#BFD6E6;margin-top:4px}
+.srcchip{font-size:19px;color:#BFE3FA;line-height:1.45;background:rgba(6,16,28,.82);padding:8px 14px;border-radius:10px}
+</style>
+<div id="stage">
+  <div class="bg" id="bgNight"></div><div class="bg" id="bgDusk"></div><div class="bg" id="bgDay"></div>
+  <svg id="lattice" width="1080" height="1920"></svg>
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <div class="tilt" id="tiltTop"></div><div class="tilt" id="tiltBot"></div>
+  <div id="scrim"></div><div class="vig"></div>
+  <div id="ov"></div>
+  <svg class="grain" width="1080" height="1920"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch" seed="3"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0"/></filter><rect width="1080" height="1920" filter="url(#n)"/></svg>
+</div>
+<script type="module" src="film.js"></script>

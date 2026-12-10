@@ -1,0 +1,7 @@
+Bed for the example film (generated with the ace-music skill, ACE-Step 1.5, MIT). Make your own; never ship the audio.
+
+python skills/ace-music/gen.py "instrumental modern minimal pop for a phone app film, soft plucky electric piano and marimba chords, warm round sub bass, tight soft kick, light finger-snap percussion, airy synth pad, steady constant groove from the first bar, upbeat but understated, bright and clean studio recording, no vocals, no breakdown, no drum fills" --duration 56 --bpm 108 --seed 71 --batch 1 --out audio/music/bed.wav
+
+Then run the beat-map skill on bed.wav -> audio/music/bed.beatmap.json (tempo, beats, bar, first_downbeat).
+In the example only the first 16 bars were steady, so mix.py extends them with a bar-aligned loop (0.7 s crossfade).
+Check where YOUR track stops being steady and change the loop point in mix.py.

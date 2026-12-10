@@ -1,0 +1,10 @@
+# downloaded by setup.mjs from the third-party skill; never committed
+src/videos/openhouse/skill/
+node_modules/
+renders/
+qa/
+design/
+out/
+audio/*.wav
+audio/music/*.wav
+voice/*.wav

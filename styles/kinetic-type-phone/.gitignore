@@ -1,0 +1,16 @@
+# built or fetched by the scripts; never committed
+hf/index.html
+hf/assets/photos/
+hf/assets/img/
+hf/assets/lib/
+assets/
+audio/cues.json
+audio/*.wav
+audio/music/*.wav
+audio/music/*.beatmap.json
+audio/levels.txt
+audio/sfx_cues.txt
+voice/*.wav
+renders/
+FINAL/
+qa/

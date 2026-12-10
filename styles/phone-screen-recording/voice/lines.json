@@ -1,0 +1,92 @@
+[
+ {
+  "id": "p01",
+  "text": "Same house, two posts. Which one gets sent?",
+  "gap": 0.5,
+  "takes": 7
+ },
+ {
+  "id": "p02",
+  "text": "Post A opens wide, with a spec-sheet caption.",
+  "gap": 0.35,
+  "takes": 3
+ },
+ {
+  "id": "p03",
+  "text": "Post B opens on one detail, and sounds like a person.",
+  "gap": 0.5,
+  "takes": 3
+ },
+ {
+  "id": "p04",
+  "text": "Pick the one you'd send to a friend. You have three seconds.",
+  "gap": 3.0,
+  "takes": 3
+ },
+ {
+  "id": "p05",
+  "text": "My pick is B. Here's why, in three steps you can copy.",
+  "gap": 0.45,
+  "takes": 3
+ },
+ {
+  "id": "p06",
+  "text": "Step one: open on the thing a buyer would point at.",
+  "gap": 0.25,
+  "takes": 3
+ },
+ {
+  "id": "p07",
+  "text": "Here, the stone fireplace, not the wide shot.",
+  "gap": 0.55,
+  "takes": 3
+ },
+ {
+  "id": "p08",
+  "text": "Step two: write the caption like a text to a friend.",
+  "gap": 0.25,
+  "takes": 3
+ },
+ {
+  "id": "p09",
+  "text": "Skip the spec sheet, and say what you'd say out loud.",
+  "gap": 0.55,
+  "takes": 7
+ },
+ {
+  "id": "p10",
+  "text": "Step three: write it for one person.",
+  "gap": 0.25,
+  "takes": 3
+ },
+ {
+  "id": "p11",
+  "text": "Picture the friend who'd love this house.",
+  "gap": 0.55,
+  "takes": 3
+ },
+ {
+  "id": "p12",
+  "text": "Instagram's head, Adam Mosseri, says sends are one of the biggest signals they use in ranking.",
+  "gap": 0.3,
+  "takes": 3
+ },
+ {
+  "id": "p13",
+  "text": "His advice: make something people would want to send to a friend.",
+  "gap": 0.5,
+  "takes": 3
+ },
+ {
+  "id": "p14",
+  "text": "At Brand, we build reels, AI video and carousels from your listing photos. You film nothing.",
+  "gap": 0.5,
+  "takes": 3
+ },
+ {
+  "id": "p15",
+  "text": "Same house, one detail, and a post worth sending.",
+  "gap": 0,
+  "takes": 3
+ }
+]

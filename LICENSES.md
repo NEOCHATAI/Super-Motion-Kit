@@ -8,7 +8,8 @@ Our own code, docs, drawn art and preview images: **MIT** ([LICENSE](LICENSE)). 
 ## Included files that carry another licence
 | What | Licence | Where |
 |---|---|---|
-| Archivo Black, Caveat, Space Mono, Inter fonts | SIL OFL 1.1 | `styles/*/**/fonts/`, licence text beside them |
+| Archivo Black, Caveat, Space Mono, Inter, Anton, JetBrains Mono fonts | SIL OFL 1.1 | `styles/*/**/fonts/`, licence text beside them |
+| Demo film (picture, ACE-Step music bed, CC0 Kenney foley; **no voice**) and the `preview.webp` loops | MIT for our picture and music; foley is CC0 (see `docs/demo/README.md`) | `docs/demo/`, `styles/*/preview.webp` |
 | Product-film shots adapted from video-shotcraft | Apache-2.0 | `styles/product-film/NOTICE.md` |
 
 ## Third-party skills (fetched by the installer, not included)
@@ -46,8 +47,9 @@ Our own code, docs, drawn art and preview images: **MIT** ([LICENSE](LICENSE)). 
 | What | Terms |
 |---|---|
 | ElevenLabs | its terms; **free plan has no commercial rights** |
-| VoiceStudio | its own terms |
-| OmniVoice model | **CC BY-NC: non-commercial** |
+| [VoiceStudio](https://github.com/VoiceStudio-Labs/VoiceStudio) (local narrator app, v0.5.10 tested; newer line at https://github.com/debpalash/VoiceStudio is untested) | app and CLI **AGPL-3.0**; every model inside has its own licence, listed in the app's `resources/backend/config/model_licenses.json`, and non-commercial models need **your** acceptance in the app |
+| [VoxCPM2](https://github.com/OpenBMB/VoxCPM) / [CosyVoice 3](https://github.com/FunAudioLLM/CosyVoice) | Apache-2.0: the engines to use for paid ads |
+| OmniVoice model weights | **CC BY-NC: non-commercial** (its tokenizer adds Higgs Audio 2 and Meta Llama 3 terms); code Apache-2.0 |
 | VoxCPM2, CosyVoice 3 | Apache-2.0 |
 | MMAudio (not installed) | code MIT, **checkpoints CC BY-NC** |
 | RobustVideoMatting (not installed) | **GPL-3.0** |
@@ -55,8 +57,8 @@ Our own code, docs, drawn art and preview images: **MIT** ([LICENSE](LICENSE)). 
 ## Data, photos, sound
 | What | Terms |
 |---|---|
-| Natural Earth map data (downloaded) | public domain |
-| Photos (downloaded, never included) | CC0, public domain, CC BY: see each style's `CREDITS.md`; CC BY needs a credit |
+| Natural Earth map data (downloaded, used by the globe and clay styles) | public domain |
+| Photos (downloaded by each style's `prepare_assets.py`, never included) | CC0, public domain, CC BY: see each style's `CREDITS.md`; CC BY needs a credit. The kinetic-type and phone styles use CC0 house photos by Wilfredo Rodriguez, NeONBRAND and SmashingIt99 |
 | Sound effects (downloaded, never included) | see `sound/SOURCES.md` |
 
 ## Names and quotes

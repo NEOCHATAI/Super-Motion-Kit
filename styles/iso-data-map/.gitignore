@@ -1,0 +1,10 @@
+# generated or copied by scripts
+assets/vendor/
+renders/
+FINAL/
+qa/*.png
+qa/*.jpg
+audio/*.wav
+audio/cues.json
+audio/levels.txt
+audio/sfx_cues.txt

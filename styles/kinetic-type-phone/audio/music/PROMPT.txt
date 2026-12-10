@@ -1,0 +1,8 @@
+Bed for the example film (generated with the ace-music skill, ACE-Step 1.5, MIT). Make your own; never ship the audio.
+
+python skills/ace-music/gen.py "instrumental modern tech tutorial underscore, tight muted kick, soft ticking hi-hats, deep round sub bass, glassy plucked synth motif, warm dark pad, steady constant pulse from the first bar, confident focused mood, clean studio recording, no vocals, no breakdown, no drum fills, no risers, no big drops" --duration 56 --bpm 120 --seed 171 --batch 2 --out audio/music/bed.wav
+
+This writes bed_1.wav and bed_2.wav. Pick one by ear, then run the beat-map skill on it:
+  audio/music/bed_1.wav  ->  audio/music/bed_1.beatmap.json  (tempo, beats, bar, first_downbeat)
+mix.py splices the bed on bar lines using that file: it keeps bars 0..21 and repeats bars 17..21 so the groove never stops.
+Change splice_bar / back_bar in mix.py to match where YOUR track stops being steady (listen for the first change of section).

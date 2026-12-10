@@ -1,0 +1,217 @@
+{
+ "name": "Game Host LOCKED (maker's narrator)",
+ "measured": "2026-12-09",
+ "playback_speed": 1.1,
+ "note": "Numbers measured from audio with narrator/voice_metrics.py. No audio is shipped. 'value' is the median over the clips, min/max show how much the narrator itself varies. Pitch is an autocorrelation tracker, so compare it only with numbers from the same tool.",
+ "clips": [
+  {
+   "label": "reference",
+   "duration_s": 5.64,
+   "words": 18,
+   "pitch": {
+    "median_hz": 174.7,
+    "p10_hz": 137.6,
+    "p90_hz": 203.1,
+    "range_st": 6.74,
+    "drift_st": 1.586,
+    "voiced_frac": 0.337
+   },
+   "spectrum": {
+    "centroid_hz": 967.9,
+    "tilt_db_oct": -4.55,
+    "hi_lo_db": -11.61
+   },
+   "loudness": {
+    "lufs": -21.06,
+    "spread_db": 1.85,
+    "p5_p95_db": 5.12
+   },
+   "rate": {
+    "words_per_s": 3.422,
+    "n_words": 18,
+    "active_s": 5.26
+   }
+  },
+  {
+   "label": "film-09",
+   "duration_s": 41.44,
+   "words": 127,
+   "pitch": {
+    "median_hz": 158.4,
+    "p10_hz": 128.5,
+    "p90_hz": 229.0,
+    "range_st": 10.0,
+    "drift_st": 1.438,
+    "voiced_frac": 0.35
+   },
+   "spectrum": {
+    "centroid_hz": 1157.6,
+    "tilt_db_oct": -5.12,
+    "hi_lo_db": -8.63
+   },
+   "loudness": {
+    "lufs": -18.42,
+    "spread_db": 1.55,
+    "p5_p95_db": 4.42
+   },
+   "rate": {
+    "words_per_s": 3.401,
+    "n_words": 127,
+    "active_s": 37.34
+   }
+  },
+  {
+   "label": "film-17",
+   "duration_s": 46.44,
+   "words": 155,
+   "pitch": {
+    "median_hz": 163.1,
+    "p10_hz": 129.7,
+    "p90_hz": 214.5,
+    "range_st": 8.71,
+    "drift_st": 1.095,
+    "voiced_frac": 0.374
+   },
+   "spectrum": {
+    "centroid_hz": 933.0,
+    "tilt_db_oct": -5.06,
+    "hi_lo_db": -11.11
+   },
+   "loudness": {
+    "lufs": -18.84,
+    "spread_db": 1.24,
+    "p5_p95_db": 3.95
+   },
+   "rate": {
+    "words_per_s": 3.639,
+    "n_words": 155,
+    "active_s": 42.59
+   }
+  },
+  {
+   "label": "film-18",
+   "duration_s": 48.6,
+   "words": 160,
+   "pitch": {
+    "median_hz": 163.8,
+    "p10_hz": 130.4,
+    "p90_hz": 217.5,
+    "range_st": 8.86,
+    "drift_st": 1.061,
+    "voiced_frac": 0.331
+   },
+   "spectrum": {
+    "centroid_hz": 1148.6,
+    "tilt_db_oct": -4.81,
+    "hi_lo_db": -8.75
+   },
+   "loudness": {
+    "lufs": -19.39,
+    "spread_db": 1.35,
+    "p5_p95_db": 4.38
+   },
+   "rate": {
+    "words_per_s": 3.924,
+    "n_words": 160,
+    "active_s": 40.77
+   }
+  },
+  {
+   "label": "film-19",
+   "duration_s": 54.52,
+   "words": 168,
+   "pitch": {
+    "median_hz": 161.7,
+    "p10_hz": 130.2,
+    "p90_hz": 221.1,
+    "range_st": 9.17,
+    "drift_st": 1.058,
+    "voiced_frac": 0.378
+   },
+   "spectrum": {
+    "centroid_hz": 1032.6,
+    "tilt_db_oct": -5.07,
+    "hi_lo_db": -9.82
+   },
+   "loudness": {
+    "lufs": -19.41,
+    "spread_db": 1.5,
+    "p5_p95_db": 4.93
+   },
+   "rate": {
+    "words_per_s": 3.251,
+    "n_words": 168,
+    "active_s": 51.68
+   }
+  }
+ ],
+ "target": {
+  "median_pitch_hz": {
+   "value": 163.1,
+   "min": 158.4,
+   "max": 174.7
+  },
+  "pitch_range_p10_p90_st": {
+   "value": 8.86,
+   "min": 6.74,
+   "max": 10.0
+  },
+  "pitch_drift_st": {
+   "value": 1.095,
+   "min": 1.058,
+   "max": 1.586
+  },
+  "rate_words_per_s": {
+   "value": 3.422,
+   "min": 3.251,
+   "max": 3.924
+  },
+  "spectral_centroid_hz": {
+   "value": 1032.6,
+   "min": 933.0,
+   "max": 1157.6
+  },
+  "spectral_tilt_db_per_octave": {
+   "value": -5.06,
+   "min": -5.12,
+   "max": -4.55
+  },
+  "high_vs_low_band_db": {
+   "value": -9.82,
+   "min": -11.61,
+   "max": -8.63
+  },
+  "loudness_lufs": {
+   "value": -19.39,
+   "min": -21.06,
+   "max": -18.42
+  },
+  "loudness_spread_db": {
+   "value": 1.5,
+   "min": 1.24,
+   "max": 1.85
+  }
+ },
+ "timbre_cepstrum_mean": [
+  9.3522,
+  -1.3604,
+  1.5832,
+  0.0274,
+  -2.9291,
+  0.8881,
+  -2.9449,
+  -0.7426,
+  0.4021,
+  -2.3195,
+  0.9967,
+  -0.4744,
+  0.0497,
+  -0.4089,
+  -0.553,
+  -0.7465,
+  -0.2194,
+  -0.8215,
+  -0.756,
+  0.0229
+ ]
+}

@@ -248,7 +248,9 @@ def transcribe(path, model_name="small.en", download_root=None, language="en"):
     key = (model_name, download_root)
     if key not in _MODEL:
         _MODEL[key] = WhisperModel(model_name, device="cpu", compute_type="int8", download_root=download_root)
-    segs, _ = _MODEL[key].transcribe(path, word_timestamps=True, language=language, beam_size=5)
+    # pass decoded samples, not the path: the newest `av` package breaks faster-whisper's own file opening
+    audio = np.asarray(load(path, 16000), dtype=np.float32)
+    segs, _ = _MODEL[key].transcribe(audio, word_timestamps=True, language=language, beam_size=5)
     return [dict(w=w.word.strip(), s=float(w.start), e=float(w.end)) for s in segs for w in s.words]
 
 

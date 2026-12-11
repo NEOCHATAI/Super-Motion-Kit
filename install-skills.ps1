@@ -87,7 +87,9 @@ foreach ($repo in $lock.repos) {
 }
 
 Write-Host "This kit's own skills:"
-foreach ($own in Get-ChildItem -Directory -Path (Join-Path $Dir 'skills')) {
+$ownSkills = Join-Path $Dir 'skills'
+if (-not (Test-Path $ownSkills)) { Write-Warning "No skills folder in $Dir. Run install.ps1 first (it copies the kit into the workspace)."; $ownSkills = Join-Path $PSScriptRoot 'skills' }
+foreach ($own in Get-ChildItem -Directory -Path $ownSkills) {
     foreach ($root in $roots) { Add-Link $root $own.Name $own.FullName }
     Write-Host "  linked   $($own.Name)"
 }

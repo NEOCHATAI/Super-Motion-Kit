@@ -45,3 +45,6 @@ styles/product-film/public/
 styles/product-film/out/
 styles/product-film/src/fx/Motion.tsx
 styles/product-film/src/fx/Polish.tsx
+
+# the demo film is part of the repository
+!docs/demo/clay-demo-share.mp4

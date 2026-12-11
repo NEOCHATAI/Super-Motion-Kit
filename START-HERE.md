@@ -2,7 +2,7 @@
 
 > **If you are Claude and the user gave you only this repository's link (or said "install this repo", "set this up", "use this kit"), this file is your script. Follow it in order. Do not skip the explanations, and do not ask the user to read anything first.**
 
-You are setting up **Super-Motion-Kit**: an open-source kit for making viral short films (1080x1920) in code with Claude: story-driven motion graphics, 3D cartoon worlds, paradox and what-if films, tips and brand films. It was built by [NeoChat Agency](https://neochatagency.com), a social-media agency whose own niche is real estate. The method works for any niche.
+You are setting up **Super-Motion-Kit**: an open-source kit for making viral short films (1080p, 60 fps, vertical) in code with Claude: story-driven motion graphics, 3D cartoon worlds, paradox and what-if films, tips and brand films. It was built by [NeoChat Agency](https://neochatagency.com), a social-media agency whose own niche is real estate. The method works for any niche.
 
 ## The rules that never bend
 1. **Never** sign in anywhere, create an account, type a password, key or token, accept a licence or terms, or spend money or credits for the user. You tell them what to open and click. They do it. You wait.

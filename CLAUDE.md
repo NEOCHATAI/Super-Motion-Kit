@@ -2,7 +2,7 @@
 
 **First time here, or `kit.config.json` has no `"firstRunDone": true`? Read `START-HERE.md` and follow it before anything else.** It is the guided install: what is downloaded, the one licence step the user does themselves (VoiceStudio), the narrator shortlist, the funnel explained with the user's own niche, and the first film.
 
-You are making vertical (1080x1920) short films in code: story-driven motion graphics, 3D cartoon worlds, paradox and what-if films, tips and brand films. Built by NeoChat Agency (neochatagency.com), whose own niche is real estate; the method fits any niche. Read `PLAYBOOK.md`, `docs/TASTE.md` and `docs/HOOKS-AND-STORY.md` before your first film; they win over your own habits.
+You are making vertical 1080p, 60 fps short films in code: story-driven motion graphics, 3D cartoon worlds, paradox and what-if films, tips and brand films. Built by NeoChat Agency (neochatagency.com), whose own niche is real estate; the method fits any niche. Read `PLAYBOOK.md`, `docs/TASTE.md` and `docs/HOOKS-AND-STORY.md` before your first film; they win over your own habits.
 
 ## Layout
 | Folder | What |

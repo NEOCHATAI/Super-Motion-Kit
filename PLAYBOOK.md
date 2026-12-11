@@ -1,4 +1,4 @@
-# Playbook (v2)
+# Playbook (v3)
 
 The rules that still stood after the films in `styles/` were made. They come from one maker's reviews of their own films, not from audience data: a good starting taste, not proof of what performs. This file is the short law; the detail is in `docs/`.
 

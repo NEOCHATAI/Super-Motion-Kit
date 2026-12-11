@@ -11,6 +11,7 @@ which shows each package's own agreements for YOU to accept.
 Options:
   -Global              also link the skills into your user skills folder
   -SkipNonCommercial   leave out repositories that have non-commercial parts
+  -SkipExtras          leave out the optional style and craft libraries (cloned read-only; about 600 MB)
   -WithProductFilm     also install the Remotion packages for styles\product-film (read Remotion's licence first)
   -SkipDeps            copy files and fetch skills only
   -SkipSkills          do not fetch third-party skills
@@ -19,6 +20,7 @@ param(
     [string]$Dir,
     [switch]$Global,
     [switch]$SkipNonCommercial,
+    [switch]$SkipExtras,
     [switch]$WithProductFilm,
     [switch]$SkipDeps,
     [switch]$SkipSkills
@@ -123,6 +125,7 @@ if (-not $SkipSkills) {
         $skillArgs = @{ Dir = $Dir }
         if ($Global) { $skillArgs.Global = $true }
         if ($SkipNonCommercial) { $skillArgs.SkipNonCommercial = $true }
+        if ($SkipExtras) { $skillArgs.SkipExtras = $true }
         & (Join-Path $Dir 'install-skills.ps1') @skillArgs
         if ($LASTEXITCODE -ne 0) { $problems.Add('Some skills did not install. Run install.ps1 again.') }
     }
@@ -190,6 +193,7 @@ $todo.Add('Claude Code: install it and sign in with your own account (https://cl
 $todo.Add('ElevenLabs (narration): create your own account, add the ElevenLabs plugin in Claude Code (/plugin), sign in yourself. A PAID plan is needed before you publish anything: see ELEVENLABS.md.')
 $todo.Add('Sound effects: download the free packs listed in sound\SOURCES.md and unzip them into sound\packs. Read each licence.')
 $todo.Add('Music (optional, NVIDIA GPU with 8 GB): cd third_party\ACE-Step-1.5 ; uv sync ; uv run acestep-download ; uv run acestep-download --model acestep-5Hz-lm-0.6B --skip-main   (more than 10 GB)')
+$todo.Add('Exact word timing (optional, recommended for launch and brand films): uv venv .venv-whisperx --python 3.12 ; uv pip install --python .venv-whisperx\Scripts\python.exe whisperx   (about 3 GB with PyTorch; used by skills\launch-craft).')
 $todo.Add('First use also downloads: the Whisper speech model (word timings) and a cut-out model (photo styles). HyperFrames is fetched by npx the first time you render.')
 $todo.Add('Local narrator (the free voice): install VoiceStudio yourself (tested: v0.5.10, https://github.com/VoiceStudio-Labs/VoiceStudio/releases/tag/v0.5.10), open its Model Catalogue and accept the model licences YOURSELF, then follow narrator\README.md (it ranks the 10 voices closest to ours for you). Some models are non-commercial: see LICENSES.md.')
 if (-not $WithProductFilm) { $todo.Add('Product film (optional): read https://www.remotion.dev/license then run install.ps1 again with -WithProductFilm.') }

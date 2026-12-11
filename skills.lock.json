@@ -22,6 +22,13 @@
     {"name": "hyperframes-earlier", "url": "https://github.com/heygen-com/hyperframes.git", "commit": "6f76b306751fdab465d9c6702228b119edd8ce30", "licence": "Apache-2.0", "nc": false, "sparse": "skills",
      "skills": {"general-video": "skills/general-video", "product-launch-video": "skills/product-launch-video", "hyperframes-animation": "skills/hyperframes-animation", "hyperframes-audio": "skills/hyperframes-audio", "hyperframes-core": "skills/hyperframes-core", "hyperframes-creative": "skills/hyperframes-creative", "hyperframes-keyframes": "skills/hyperframes-keyframes", "hyperframes-studio": "skills/hyperframes-studio"}},
     {"name": "ACE-Step-1.5", "url": "https://github.com/ACE-Music/ACE-Step-1.5.git", "commit": "ca1e85fe9430179831e6bc6be790c332190a3866", "licence": "MIT (music model used by the ace-music skill; weights are a separate manual download)", "nc": false,
-     "skills": {}}
+     "skills": {}},
+    {"name":"claude-drawing-skill","url":"https://github.com/cloveric/claude-drawing-skill.git","commit":"6af36dc717b63d6ddafb54d2eaa120cacd99ab4d","licence":"MIT","nc":false,"group":"extras","skills":{"claude-drawing":"."}},
+    {"name":"bang-motion","url":"https://github.com/bangtutorial/bang-motion.git","commit":"c1aa65e921c970d858705fcb4a53a8294d1a4131","licence":"MIT","nc":false,"group":"extras","skills":{"bang-motion":"."}},
+    {"name":"huashu-art-motion","url":"https://github.com/alchaincyf/huashu-art-motion.git","commit":"ca7faa69ef7fd4e811a097ed4363d04810767157","licence":"MIT (instructions mostly Chinese; character frames need an image model, which this kit does not use)","nc":false,"group":"extras","skills":{"huashu-art-motion":"."}},
+    {"name":"vox-director","url":"https://github.com/alisa0808/vox-director.git","commit":"6a85a7c341610442a6a5b1885e6e0217ab82a11f","licence":"MIT. READ ONLY: its pipeline runs on the paid Atlas Cloud API; this kit never uses that path","nc":false,"group":"extras","skills":{}},
+    {"name":"motionmaxxing","url":"https://github.com/Tejashmakwana/motionmaxxing.git","commit":"8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c","licence":"Apache-2.0; bundles GSAP (GreenSock no-charge licence, not open source). READ ONLY: used by the launch-craft skill","nc":false,"group":"extras","skills":{}},
+    {"name":"cinetic","url":"https://github.com/Leonxlnx/cinetic.git","commit":"95252313ff821e8c450455e13bdf013acb557369","licence":"MIT; builds on Remotion (its own licence). READ ONLY","nc":false,"group":"extras","skills":{}},
+    {"name":"reanimate","url":"https://github.com/NiazMorshed2007/reanimate.git","commit":"3f7a55a2986a84ca2173e86ee9127eefe31d046d","licence":"MIT. READ ONLY (needs Bun; not tested on Windows)","nc":false,"group":"extras","skills":{}}
   ]
 }

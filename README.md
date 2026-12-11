@@ -131,15 +131,30 @@ Most AI voiceovers sound like AI. Ours is a locally designed voice, locked as a 
 | Git, Node.js 22+, ffmpeg, Python 3.10 to 3.13 | the installer checks and offers `winget` |
 | GPU | the clay and 3D styles want a real one; local music (ACE-Step) was run on an NVIDIA 8 GB card |
 
+## The one outside API (and why it is optional)
+**The only outside API that makes the result better is ElevenLabs, and only for narration.** Everything else in this kit runs free and local: the narrator (VoiceStudio), the music (ACE-Step), the timing, the renderers. **If you skip ElevenLabs, the free local narrator works fine.** The kit does not use any other paid or cloud generation service; one optional library it links (vox-director) is built on one, and the kit tells Claude to read it only.
+
 ## What costs money
 
 | Thing | Cost |
 |---|---|
 | Claude Code | your plan or API usage |
-| Narrator | **free** with VoiceStudio. ElevenLabs is optional and needs a **paid** plan for anything you publish: free-plan audio is not for commercial use |
+| Narrator | **free** with VoiceStudio (works fine). ElevenLabs, the only outside API that improves quality, is optional and needs a **paid** plan for anything you publish: free-plan audio is not for commercial use |
 | HyperFrames | the renderer is open source; its `reverse-any-video` and `style-sampling` skills need a paid HyperFrames plan |
 | Remotion (3D cartoon and product film only) | free for individuals and companies up to three people, otherwise paid |
 | Effects, maps, fonts, local music | free sources, each with its own licence |
+
+## More looks, and a craft layer for launch and brand films
+`install.ps1` also fetches optional libraries (about 600 MB, read-only clones at pinned commits; skip them with `-SkipExtras`). The full list with licences is in [`docs/REFERENCES.md`](docs/REFERENCES.md#13-style-and-craft-libraries-added-2026-12-11).
+
+| For | Library | What it adds |
+|---|---|---|
+| Top and middle of funnel (more looks) | **claude-drawing-skill** | 83 painting styles drawn in code only (offline, same seed gives the same picture, every stage can be saved for a draw-on reveal) |
+| | **bang-motion** | a motion-designer skill: a style brief, 19 concepts, 10 styles, one HTML page rendered to video |
+| | **huashu-art-motion** | 36 art-style recipes and 9 explainer styles (Kurzgesagt, Vox, whiteboard, 3Blue1Brown, kinetic type...), reference-film breakdown and QA scripts |
+| | vox-director (read only) | the Vox paper-collage look; its own pipeline needs a paid cloud API, which this kit does not use |
+| Launch, brand and bottom-of-funnel films | **launch-craft** (our skill) | exact word timing with WhisperX, a measured check of the finished film (cut-to-sound sync, motion, empty frames, end hold, loudness), brand capture from a site, and a reading list |
+| | motionmaxxing, cinetic, reanimate (read only) | the craft laws and measured motion data behind launch-craft; ideas for a Remotion-based motion library and for recreating a reference animation |
 
 ## Licences, honestly
 Our own code, docs and art are [MIT](LICENSE). Third-party skills, models, fonts, sounds and photos **keep their own licences, some of them non-commercial**: [`LICENSES.md`](LICENSES.md). The kit never signs in, accepts a licence or spends money for you.
@@ -151,7 +166,7 @@ styles/        14 film styles (source, STYLE.md, preview)
 narrator/      the local narrator: licence steps, target fingerprint, top-10 shortlist tool
 docs/          funnel, hooks and story, taste, references, camera/light/render, viral formats, demo, trend notes
 tools/         voice, timing, mix, master, text and delivery checks
-skills/        our own skills: beat-map, ace-music, launch-film, trend-hunt, niche-adapter
+skills/        our own skills: beat-map, ace-music, launch-film, launch-craft, trend-hunt, niche-adapter
 sound/         where effects come from, sound rules, cue vocabulary
 PLAYBOOK.md  ELEVENLABS.md  LICENSES.md  install.ps1  install-skills.ps1  skills.lock.json
 ```

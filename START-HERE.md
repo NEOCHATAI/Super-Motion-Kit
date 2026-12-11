@@ -43,10 +43,13 @@ The best free voice we found runs locally in **VoiceStudio**. Read `narrator/REA
 3. Put VoiceStudio's CLI path in `kit.config.json` (`VOICESTUDIO_CLI`). Run `narrator/shortlist.py` as `narrator/README.md` says.
 4. When it finishes, send the user the **top 10 narrator candidates** (the `shortlist/` samples and the `SHORTLIST.md` table: rank, engine, licence, score, a one-line description). Say: "These are the voices closest to the narrator we use ourselves, ranked for motion-graphic shorts. Listen and tell me your favourite, or tell me what to change (deeper, warmer, faster)."
 5. Lock their pick as their own designed voice (never clone a real person or a stock voice) and write `VOICESTUDIO_VOICE_ID` and `VOICESTUDIO_REF` into `kit.config.json`.
-If the user has a paid ElevenLabs plan and prefers it, follow `ELEVENLABS.md` instead. Never use a free-plan ElevenLabs voice for anything they publish.
+Tell the user plainly: **the only outside API that makes the result better is ElevenLabs (narration), and it is optional; VoiceStudio works fine.** If the user has a paid ElevenLabs plan and prefers it, follow `ELEVENLABS.md` instead. Never use a free-plan ElevenLabs voice for anything they publish.
 
 ## Step 5: music and sound
 Tell the user about the sound packs in `sound/SOURCES.md` (free, each with its own licence: they download and read them) and the optional local music model (ACE-Step; large download; NVIDIA GPU). Ask what they want to do now; do not block on it.
+
+## Step 5b: the optional libraries (tell them, they are already downloaded)
+`install.ps1` cloned the extra style and craft libraries into `third_party\` (read-only; list in `docs/REFERENCES.md` section 4). Tell the user in two lines what they add (more painted and explainer looks for top and middle of funnel; `launch-craft` for launch, brand and bottom-of-funnel films) and that nothing from them runs without Claude reading the code first. Exact word timing needs a 3 GB WhisperX install: ask before doing it. Never use vox-director's cloud pipeline.
 
 ## Step 6: learn the user's business, then explain the funnel with examples
 Ask, one question at a time: What is your niche? What do you sell? Who do you want to reach? What would a customer do next (book, DM, visit)? Then run the `niche-adapter` skill (`skills/niche-adapter/SKILL.md`). Explain, with the user's own niche in the examples:

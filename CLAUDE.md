@@ -10,7 +10,7 @@ You are making vertical (1080x1920) short films in code: story-driven motion gra
 | `styles/<name>/` | A finished film as source. Read its `STYLE.md` first |
 | `projects/<film>/` | Your films. Copy a style folder here; never edit `styles/` for a new film |
 | `tools/` | Voice, timing, mix, master, checks. Python is `.venv\Scripts\python.exe` |
-| `skills/` | Own skills: `beat-map`, `ace-music`, `launch-film`, `trend-hunt`, `niche-adapter` (third-party ones are linked in `.claude/skills`) |
+| `skills/` | Own skills: `beat-map`, `ace-music`, `launch-film`, `launch-craft` (QA and timing layer for launch, brand and bottom-of-funnel films), `trend-hunt`, `niche-adapter` (third-party ones are linked in `.claude/skills`) |
 | `sound/` | Where effects come from and how to use them |
 | `narrator/` | The local narrator: licence steps, target voice fingerprint, the top-10 shortlist tool |
 | `docs/` | Funnel, hooks and story, taste (the maker's feedback, append-only), references, camera/light/render, viral formats, trend notes |

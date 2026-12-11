@@ -1,5 +1,7 @@
 # ElevenLabs narration
 
+> **ElevenLabs is the only outside API in this kit that improves the result, and it is optional.** The free local narrator (VoiceStudio, see `narrator/README.md`) works fine. Use ElevenLabs only if you have a paid plan and prefer its voice.
+
 ## Setup
 1. Create your own ElevenLabs account at https://elevenlabs.io.
 2. In Claude Code, run `/plugin`, add the **ElevenLabs** plugin, and sign in when it asks. You do the sign-in; Claude never does.

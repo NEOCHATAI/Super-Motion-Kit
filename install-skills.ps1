@@ -5,11 +5,13 @@ and links them (and this kit's own skills) into <Dir>\.claude\skills. Safe to ru
   powershell -ExecutionPolicy Bypass -File .\install-skills.ps1 -Dir D:\super-motion
 Options:  -Global              also link into your user skills folder (never replaces an existing entry)
           -SkipNonCommercial   leave out repositories that have non-commercial parts
+          -SkipExtras          leave out the optional style and craft libraries (group "extras" in skills.lock.json, about 600 MB)
 #>
 param(
     [Parameter(Mandatory = $true)][string]$Dir,
     [switch]$Global,
-    [switch]$SkipNonCommercial
+    [switch]$SkipNonCommercial,
+    [switch]$SkipExtras
 )
 $ErrorActionPreference = 'Continue'
 $Dir = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Dir)
@@ -70,6 +72,7 @@ if ($Global) {
 
 Write-Host "Third-party skills (each keeps its own licence):"
 foreach ($repo in $lock.repos) {
+    if ($SkipExtras -and $repo.group -eq 'extras') { Write-Host "  skipped  $($repo.name) (optional extra)"; continue }
     if ($SkipNonCommercial -and $repo.nc) { Write-Host "  skipped  $($repo.name) (has non-commercial parts)"; continue }
     if (-not (Sync-Repo $repo)) { $failed += $repo.name; continue }
     $flag = ''

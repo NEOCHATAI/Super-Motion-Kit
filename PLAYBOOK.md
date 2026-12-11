@@ -114,3 +114,6 @@ Music-led films (launch, product): fit the song's real tempo first (`beat-map`),
 
 ## 9. Maker
 The kit comes from [NeoChat Agency](https://neochatagency.com), an agency whose own niche is real estate; the worked funnel in `docs/FUNNEL.md` is its real-estate channel. Taste and rules are the maker's and are append-only in `docs/TASTE.md`.
+
+## Launch, brand and bottom-of-funnel films: launch-craft (added 2026-12-11)
+For launch, brand and BOFU films use `launch-film` and `hyperframes` as before, plus the `launch-craft` skill: exact word timing (WhisperX), a measured check of the finished MP4 (`look.py`: cut-to-sound sync, motion level, empty frames, end hold, loudness) and brand capture from a site. Not for top or middle of funnel. The only outside API that improves quality in this kit is ElevenLabs (narration), and it is optional; the free local narrator works fine.

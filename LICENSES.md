@@ -25,6 +25,14 @@ Our own code, docs, drawn art and preview images: **MIT** ([LICENSE](LICENSE)). 
 | [threejs-skills](https://github.com/CloudAI-X/threejs-skills) | MIT | |
 | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | two skills need a paid plan; the CLI has its own telemetry |
 | [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) | MIT code and the checkpoints we used | large download |
+| [claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill) | MIT | optional extra |
+| [bang-motion](https://github.com/bangtutorial/bang-motion) | MIT | optional extra |
+| [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | MIT | optional extra; its showcase uses real paintings: study only |
+| [vox-director](https://github.com/alisa0808/vox-director) | MIT | read only: its pipeline needs a paid cloud API the kit never uses |
+| [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Apache-2.0; **bundles GSAP (GreenSock no-charge licence, not open source)** | read only; used by launch-craft |
+| [cinetic](https://github.com/Leonxlnx/cinetic) | MIT | read only; builds on Remotion |
+| [reanimate](https://github.com/NiazMorshed2007/reanimate) | MIT | read only |
+| [WhisperX](https://github.com/m-bain/whisperX) | BSD-2-Clause | installed separately with pip |
 
 ## Libraries and apps
 | What | Licence |

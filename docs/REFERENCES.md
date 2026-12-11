@@ -6,7 +6,7 @@ Every row has the real URL, the licence as we read it, what we used it for, and 
 
 **House rule on other people's work.** Study formats and techniques; never copy another creator's footage, characters, script, voice or look, and never name another creator's video in your own captions. Where a source below is a creator's reference material, it is for private study only.
 
-Contents: [1 Render and build](#1-render-and-build) · [2 Skills](#2-claude-skills) · [3 3D and camera](#3-3d-camera-and-lighting-knowledge) · [4 Voice](#4-voice-and-narration) · [5 Music](#5-music) · [6 Sound effects](#6-sound-effects) · [7 Fonts](#7-fonts) · [8 Photos and data](#8-photos-maps-and-data) · [9 Style and learning sources](#9-style-and-learning-sources) · [10 Platform sources](#10-platform-sources) · [11 Do not use](#11-do-not-use-or-use-only-with-care) · [12 Not verified](#12-could-not-verify)
+Contents: [1 Render and build](#1-render-and-build) · [2 Skills](#2-claude-skills) · [3 3D and camera](#3-3d-camera-and-lighting-knowledge) · [4 Voice](#4-voice-and-narration) · [5 Music](#5-music) · [6 Sound effects](#6-sound-effects) · [7 Fonts](#7-fonts) · [8 Photos and data](#8-photos-maps-and-data) · [9 Style and learning sources](#9-style-and-learning-sources) · [10 Platform sources](#10-platform-sources) · [11 Do not use](#11-do-not-use-or-use-only-with-care) · [12 Not verified](#12-could-not-verify) · [13 Style and craft libraries](#13-style-and-craft-libraries-added-2026-12-11)
 
 ---
 
@@ -182,3 +182,20 @@ These were not confirmed in this session (blocked, empty or missing). Each row a
 - The maker's motion-graphics field guide and template catalogue (no public URL recorded).
 - lemo-opuscar's per-file licence mapping beyond "code MIT": the guides' CC BY-NC 4.0 term comes from the kit's earlier check of its `LICENSE`.
 - ACE-Step weights "MIT": taken from the kit's earlier check, not re-read on the model card today.
+
+---
+
+## 13. Style and craft libraries (added 2026-12-11)
+Fetched read-only into `third_party/` at the commits pinned in `skills.lock.json` (group "extras"; skip with `-SkipExtras`). Read a library's code before running any of it; the kit never runs their installers. Licences read from each repository's LICENSE file on 2026-12-11; claims about what a library does are from its README and our own tests where marked.
+
+| Name | URL | Licence | What it adds | Watch out |
+|---|---|---|---|---|
+| claude-drawing-skill | https://github.com/cloveric/claude-drawing-skill | MIT | 83 painting styles drawn with NumPy and Pillow only: offline, CPU, same seed gives the same picture, every stage can be saved for a draw-on animation. **Tested:** the ink-wash example renders in about 5 seconds | Its SKILL.md is very long (about 3,100 lines). Chinese titles need a CJK font |
+| bang-motion | https://github.com/bangtutorial/bang-motion | MIT | A motion-designer skill: a required style brief, 19 concepts, 10 styles (grainy gradient, poster colour-block, product tour, flat vector, visual journalism, vintage sketch, cartoon collage...), one HTML page that plays like video, frame export through Chrome | Render with HyperFrames if you want the kit's pipeline and checks |
+| huashu-art-motion | https://github.com/alchaincyf/huashu-art-motion | MIT | 36 art-style recipe cards, 9 explainer "grammars" (Kurzgesagt, Vox, whiteboard, 3Blue1Brown, storytime, kinetic type, keynote, finance chart), a reference-film breakdown script, a QA script, a long-scroll film skeleton | Most instructions are in Chinese. Its person frames need an image model, which this kit does not use. Its showcase films use real paintings and mascots: study, do not copy |
+| vox-director | https://github.com/alisa0808/vox-director | MIT | The Vox paper-collage look (collage posters, themes, a local keyframe engine) | **Its pipeline runs on the paid Atlas Cloud API and needs an API key. The kit never uses that path** (cost, uploads, voice rules). Read it for the look only |
+| motionmaxxing | https://github.com/Tejashmakwana/motionmaxxing | Apache-2.0; bundles GSAP 3.12.5 (GreenSock no-charge licence, not open source) | Craft laws and measured motion data from 53 professional moments; a rating gate; `look.py` (finished-film check), `brand.mjs` (brand capture). **Tested:** `look.py` and `brand.mjs` work on our films and sites | Early release. Its own renderer, voice and image scripts are not used. Its taste rules (no HUD labels, no slammed type) differ from ours: use as questions, not law |
+| cinetic | https://github.com/Leonxlnx/cinetic | MIT; builds on Remotion (own licence, free for individuals and companies up to three people) | A 192-piece motion library and polish passes for launch films, built on Remotion | Not wired in: the kit renders with HyperFrames. Ideas only |
+| reanimate | https://github.com/NiazMorshed2007/reanimate | MIT | Records an animation, rebuilds it in code, films the copy and compares, 2 to 5 rounds | Needs Bun; its README does not list Windows as tested. Not wired in |
+| WhisperX | https://github.com/m-bain/whisperX | BSD-2-Clause | Word-level forced alignment (wav2vec2): exact start and end of every spoken word, used by `skills/launch-craft`. **Tested:** it fixed a cue that older word timings had placed half a second early | Installed separately with pip (about 3 GB with PyTorch); the kit asks first |
+

@@ -8,7 +8,7 @@ description: Read a song with librosa and get the cut grid for a motion graphic 
 One command, on any audio or video file:
 
 ```
-<workspace>/.venv/Scripts/python.exe <this skill folder>/scripts/beatmap.py <song> [--bpm-hint 130] [--out x.beatmap.json]
+<workspace>/.venv/Scripts/python.exe (macOS and Linux: .venv/bin/python) <this skill folder>/scripts/beatmap.py <song> [--bpm-hint 130] [--out x.beatmap.json]
 ```
 
 `install.ps1` creates that `.venv` with librosa in it.

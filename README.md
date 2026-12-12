@@ -11,7 +11,7 @@ Hook, script, narrator, picture, camera, sound and checks in one repository. Sen
 [![Built with Claude Code](https://img.shields.io/badge/built%20with-Claude%20Code-8a5cff)](https://claude.com/claude-code)
 [![Styles](https://img.shields.io/badge/styles-150%2B-ff4f8a)](docs/STYLES.md)
 [![Output](https://img.shields.io/badge/output-1080p%20%C2%B7%2060%20fps-27e3ff)](#how-a-film-is-made)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-555)](#requirements)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%C2%B7%20macOS%20(experimental)-555)](#requirements)
 
 <img src="docs/demo/clay-demo.webp" width="300" alt="A clay stop-motion house film made with this kit"><br>
 <sub>Made with the kit: <b>"A house that grows 1 percent a day"</b> (clay). Silent loop; the <a href="docs/demo/clay-demo-share.mp4">full captioned cut</a> has its narration removed for licence reasons, <a href="docs/demo/README.md">see why</a>.</sub>
@@ -37,7 +37,7 @@ That is the whole instruction. The repository is a **pre-prompted skill pack**: 
 5. **Optionally hunts trending references** on Instagram and TikTok in *your own signed-in browser* (read-only, [`skills/trend-hunt`](skills/trend-hunt/SKILL.md)).
 6. **Makes your first film.**
 
-Prefer a classic install? `powershell -ExecutionPolicy Bypass -File .\install.ps1 -Dir D:\super-motion` does the machine setup without the conversation. [`install.ps1`](install.ps1) is short; read it first.
+Prefer a classic install? On Windows, `powershell -ExecutionPolicy Bypass -File .\install.ps1 -Dir D:\super-motion` does the machine setup without the conversation; on a Mac (experimental), `bash install.sh --dir ~/super-motion`. [`install.ps1`](install.ps1) is short; read it first.
 
 ---
 
@@ -161,7 +161,7 @@ Most AI voiceovers sound like AI. Ours is a locally designed voice, locked as a 
 
 | Need | Notes |
 |---|---|
-| Windows 10 or 11 | built and tried on Windows 11 only |
+| Windows 10 or 11 | built and tried on Windows 11. **macOS (Apple Silicon or Intel) is experimental and untested**: run `bash install.sh --dir ~/super-motion` instead of `install.ps1`; the installer and path fixes are written for it, but nobody has run the whole kit on a Mac yet. Linux: same script, unsupported |
 | PC | 16 GB RAM recommended; 30 GB of disk, 60 GB or more with the local music model |
 | [Claude Code](https://claude.com/claude-code) | your own account and plan. Building a film uses a lot of it |
 | Git, Node.js 22+, ffmpeg, Python 3.10 to 3.13 | the installer checks and offers `winget` |
@@ -189,7 +189,7 @@ docs/          funnel, hooks and story, taste, references, styles, camera/light/
 tools/         voice, timing, mix, master, text and delivery checks
 skills/        our own skills: beat-map, ace-music, launch-film, launch-craft, trend-hunt, niche-adapter
 sound/         where effects come from, sound rules, cue vocabulary
-PLAYBOOK.md  ELEVENLABS.md  LICENSES.md  CHANGELOG.md  install.ps1  install-skills.ps1  skills.lock.json
+PLAYBOOK.md  ELEVENLABS.md  LICENSES.md  CHANGELOG.md  install.ps1  install-skills.ps1  install.sh  skills.lock.json
 ```
 
 ---

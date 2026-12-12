@@ -31,9 +31,9 @@ Ask: "Which folder should I install into? Pick a drive with at least 30 GB free 
 
 ## Step 3: get the kit and read it
 1. Clone this repository into a new folder named `Super-Motion-Kit` **outside** the install folder (if it is not already cloned).
-2. Read `CLAUDE.md`, `README.md`, `install.ps1`, `install-skills.ps1`, `skills.lock.json` and `LICENSES.md`.
+2. Check the user's operating system. Read `CLAUDE.md`, `README.md`, `skills.lock.json`, `LICENSES.md` and the installer for their system: `install.ps1` and `install-skills.ps1` on Windows; `install.sh` and `tools/install.mjs` on macOS or Linux.
 3. Tell the user in 5 lines what `install.ps1` will do (copy the kit, fetch the pinned third-party repos, link the skills, build a Python environment, install Node packages and a headless browser) and which repos have non-commercial parts. Wait for their go-ahead.
-4. Run: `powershell -ExecutionPolicy Bypass -File .\install.ps1 -Dir "<their folder>"`. If it offers `winget` installs, let the user answer.
+4. Run it. **Windows:** `powershell -ExecutionPolicy Bypass -File .\install.ps1 -Dir "<their folder>"` (if it offers `winget` installs, let the user answer). **macOS:** `bash install.sh --dir "<their folder>"` (if it offers Homebrew installs, let the user answer). **macOS support is experimental and untested: tell the user plainly, run it, and write down anything that breaks so they can report it.**
 5. Show the checklist it prints. Fix problems it lists, then run it again (it is safe to repeat).
 
 ## Step 4: the narrator (the one licence step that needs the user)

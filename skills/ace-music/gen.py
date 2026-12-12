@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.join(_k, "tools"))
 import kitconfig
 
 REPO = kitconfig.ACE_STEP_DIR
-VENV_PY = os.path.join(REPO, ".venv", "Scripts", "python.exe")
+VENV_PY = os.path.join(REPO, ".venv", "Scripts", "python.exe") if os.name == "nt" else os.path.join(REPO, ".venv", "bin", "python")
 _C = kitconfig.CACHE_DIR
 ENV = {
     "HF_HOME": os.path.join(_C, "hf"),

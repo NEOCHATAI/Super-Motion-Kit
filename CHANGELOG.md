@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.1.0 (2026-12-11)
+- **macOS support, experimental and untested on a Mac.** New `install.sh` and `tools/install.mjs` (the installer ported to Node: copy the kit, fetch pinned skills, link them, Python environment, Node packages, headless browser). The music tool now finds the right Python on macOS and Linux. START-HERE picks the installer by operating system. VoiceStudio ships Mac builds; ACE-Step on a Mac is untested.
+
 ## v3.0.0 (2026-12-11)
 - README rewritten: the real style count (150+ styles, 300+ with variations, method in `docs/STYLES.md`), a gallery of 20 of our own top-of-funnel films with their styles, how a film is made, and the pre-prompted skill pack.
 - Optional style and craft libraries fetched read-only at pinned commits: claude-drawing-skill (83 painting styles), bang-motion, huashu-art-motion, vox-director (read only), motionmaxxing, cinetic, reanimate. `-SkipExtras` leaves them out.

@@ -33,7 +33,7 @@ export function brickGeo(w, d, h, studs = true) {
 }
 export function brick(w, d, h, color, o = {}) {
   const m = new THREE.Mesh(brickGeo(w, d, h, o.studs !== false), plastic(color, o));
-  m.castShadow = true; m.receiveShadow = true;
+  m.castShadow = true; m.receiveShadow = true; m.userData.size = [w, d, h];
   return m;
 }
 
@@ -44,10 +44,20 @@ export class BrickSet {
   constructor() { this.group = new THREE.Group(); this.items = []; }
   add(mesh, x, y, z, t0, o = {}) {   // x, y, z in stud units (bottom centre of the brick)
     mesh.userData.fin = { x: x * K, y: y * K, z: z * K, rx: o.rx || 0, ry: o.ry || 0, rz: o.rz || 0 };
-    mesh.userData.t0 = t0; mesh.userData.from = o.from || "up"; mesh.userData.legs = o.legs || []; mesh.userData.hideAfter = o.hideAfter ?? Infinity;
+    mesh.userData.t0 = t0; mesh.userData.tag = o.tag || ""; mesh.userData.from = o.from || "up"; mesh.userData.legs = o.legs || []; mesh.userData.hideAfter = o.hideAfter ?? Infinity;
     this.group.add(mesh); this.items.push(mesh); return mesh;
   }
   put(w, d, h, color, x, y, z, t0, o = {}) { return this.add(brick(w, d, h, color, o), x, y, z, t0, o); }
+  /** Everything a sound designer needs: when each brick seats, lifts off and lands. [{ t, type: "seat" | "lift" | "land", size, tag }] */
+  events() {
+    const ev = [];
+    for (const m of this.items) {
+      const u = m.userData, size = u.size || [1, 1, BR];
+      ev.push({ t: +(u.t0 + 4 / POSE).toFixed(3), type: "seat", size, tag: u.tag });
+      for (const L of u.legs) { ev.push({ t: +L.t0.toFixed(3), type: "lift", size, tag: u.tag }); ev.push({ t: +L.t1.toFixed(3), type: "land", size, tag: u.tag }); }
+    }
+    return ev.sort((a, b) => a.t - b.t);
+  }
   update(tq) {
     for (const m of this.items) {
       const u = m.userData, f = u.fin, k = Math.floor((tq - u.t0) * POSE + 1e-4);
@@ -156,7 +166,7 @@ export function buildMosaic(set, text, o) {            // o: { x, y, z (studs, c
       const mesh = brick(len, 1, PL, o.color, {});
       const hr = ((Math.sin(n * 12.9898 + 4.1) * 43758.5453) % 1 + 1) % 1;
       const leave = o.leave === undefined ? {} : { legs: [{ t0: o.leave + hr * 0.12, t1: o.leave + 0.55 + hr * 0.12, to: [cx + (hr - 0.5) * 8, cy + 40, o.z], arc: 0, spin: [0, 0, (hr - 0.5) * 3] }], hideAfter: o.leave + 0.75 };
-      set.add(mesh, cx, cy, o.z, o.t0 + (n++) * (o.step ?? 0.02), { rx: Math.PI / 2, from: "front", ...leave });
+      set.add(mesh, cx, cy, o.z, o.t0 + (n++) * (o.step ?? 0.02), { rx: Math.PI / 2, from: "front", tag: "letter", ...leave });
       mesh.userData.fin.y = cy * K; mesh.userData.fin.z = o.z * K;
       i += len;
     }

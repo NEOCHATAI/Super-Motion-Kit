@@ -14,7 +14,7 @@ node engine\render.mjs --stills 2,5,9,13,18 --samples 24     # look first (fast)
 node engine\render.mjs --sheet 1.0 --name v1                 # contact sheet of the whole film
 node engine\render.mjs --video qa\picture.mp4 --samples 28   # 60 fps, about 75 s for 19 s of film on a mid GPU
 ```
-Then narration and sound as in every style: `tools\prep_voice.py` and `tools\word_timings.py` for the voice, `tools\make_sfx.py` / `tools\mix.py` for the mix, `tools\finish.py` for the last pass. `voice/words.json` is demo timing for the example script, not a recording.
+Narration is optional: `tools\prep_voice.py` and `tools\word_timings.py` for a voice. Sound is built from the picture, see below. `voice/words.json` is demo timing for the example script, not a recording.
 
 **Needs:** a GPU (Chromium is asked for Direct3D 11 on Windows). Set `KIT_CHROME` if you want a specific Chrome.
 
@@ -29,8 +29,16 @@ Then narration and sound as in every style: `tools\prep_voice.py` and `tools\wor
 ## Words and trademarks
 This is **our own** brick system and a blocky character of our own design, not a copy of any toy company's figure. Do not use a toy company's name, logo, real figure designs or sets in titles, thumbnails or captions, and do not call the film by its brand name: say "brick stop-motion". The kit is not affiliated with or endorsed by any toy maker.
 
-## Sound plan
-Plastic is the sound: soft clicks and snaps on every brick seat, a clatter for a pile, a short whoosh when bricks fly, a tick per letter while a mosaic builds, a low thud for the big reveal. Music: a light, bouncy bed. Voice: friendly and clear.
+## Sound (built in, no narrator needed)
+Plastic is the sound: a dry click and a small knock every time a brick seats (bigger for roof slabs), a tick per mosaic letter, a clatter when bricks land in a pile, soft whooshes on flights, a thud when the title wall drops in, a chime on the reveal. The engine writes every brick seat, lift and landing as events, so the sound follows the picture exactly and re-timing a shot re-times its sound.
+```powershell
+node engine\render.mjs --events audio\events.json          # every brick event (726 in the demo)
+python tools\make_sfx.py audio\sfx                          # whoosh, pop, sub, chime made in code
+python audio\build_cues.py                                  # events -> audio\cues.txt (names of CC0 Kenney sounds, see sound/SOURCES.md)
+python tools\mix.py --bed audio\bed.wav --cues audio\cues.txt --out audio\mix.wav --seconds 19.4 --bed-lufs -28
+python tools\finish.py qa\picture.mp4 audio\mix.wav FINAL\film.mp4
+```
+The bed is a light, bouncy toy-music-box and marimba loop made with the `ace-music` skill (112 bpm); put it 25 to 28 LU under the effects so the bricks lead. Add a voice with `--voice` and `tools/mix.py` places the bed under it.
 
 ## Adapting
 Keep `bricks.js`, `studio.js`, `anim.js`; write a new shot list in `film.js` and new sets in `props.js` (a car, a bridge, a tower, a staircase are each a short list of bricks). Use `BrickSet.put(w, d, h, color, x, y, z, t0, { legs })` for everything; a `legs` entry moves a brick to a new place with an arc and a spin. `houseWalls()` returns plain specs so a film can swap, recolour or move each brick.

@@ -8,6 +8,8 @@ import { BrickSet, brick, buddy, buildMosaic, COL, K, BR, PL } from "./bricks.js
 import { houseWalls, houseExtras, tree, flowers, road } from "./props.js";
 
 export const DUR = 18.8;
+// moments that are not a single brick: whooshes, the wall dropping in, the reveal, hops
+export const MARKS = [{ t: 5.3, type: "hop" }, { t: 7.0, type: "whoosh" }, { t: 11.0, type: "wall" }, { t: 11.6, type: "hop" }, { t: 14.3, type: "whoosh" }, { t: 14.9, type: "whoosh" }, { t: 17.0, type: "reveal" }];
 export const SHOTS = [
   { id: "build", a: 0, b: 3.4 },      // "Take a house."
   { id: "one", a: 3.4, b: 7.0 },      // "Replace one brick. Still the same house."
@@ -93,5 +95,5 @@ export async function createFilm(canvas) {
     world.focus.set(...c.target);
     return { shot };
   }
-  return { studio, world, pose, shotAt, layout: () => ({ issues: [] }), draw(t, o = {}) { const { shot } = pose(t); studio.render(world, null, { samples: o.samples ?? 28, grainSeed: Math.round(t * 60) }); return shot.id; } };
+  return { studio, world, pose, shotAt, events: () => [...set.events(), ...MARKS].sort((a, b) => a.t - b.t), layout: () => ({ issues: [] }), draw(t, o = {}) { const { shot } = pose(t); studio.render(world, null, { samples: o.samples ?? 28, grainSeed: Math.round(t * 60) }); return shot.id; } };
 }

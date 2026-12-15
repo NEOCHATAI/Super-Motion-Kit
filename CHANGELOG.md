@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.3.1 (2026-12-15)
+- **Brick stop-motion now has sound design.** The engine exports every brick seat, lift and landing (`node engine/render.mjs --events`), `audio/build_cues.py` turns them into plastic clicks, knocks, a pile clatter, ticks per mosaic letter, whooshes, a thud and a chime, and `tools/mix.py` + `tools/finish.py` master it. No narrator needed.
+
 ## v3.3.0 (2026-12-15)
 - **New style: [`brick-stop-motion`](styles/brick-stop-motion/STYLE.md).** Nostalgic toy-brick stop-motion for explainers and paradoxes: glossy studded bricks that drop in and fly between places on twos, a block character with four faces, stud-mosaic lettering (a 5 x 7 pixel font, any text), reusable props, and a depth-of-field studio that makes the set read as a tabletop miniature. The demo tells the ship-of-Theseus paradox in bricks (a red house is swapped brick by brick for blue, then rebuilt from the old bricks). Everything is our own geometry; the style page explains why not to use a toy company's name or designs. `tools/vendor_libs.mjs` now also vendors three.js for this style.
 

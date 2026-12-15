@@ -1,5 +1,6 @@
 // node engine/render.mjs --stills 0,4.95,12.6        full-quality stills -> qa/stills
 // node engine/render.mjs --sheet 0.9 [--name v1]     contact sheet      -> qa/sheet-v1.jpg
+// node engine/render.mjs --events audio/events.json   every brick seat / lift / landing, for the sound designer
 // node engine/render.mjs --video renders/picture.mp4 [--from a --to b --samples 36 --workers 1]
 import { createServer } from "node:http";
 import { readFileSync, mkdirSync, writeFileSync, rmSync } from "node:fs";
@@ -49,6 +50,11 @@ if (A.video) mkdirSync(dirname(String(A.video)), { recursive: true });
     const cols = Number(A.cols || 8), rows = Math.ceil(n / cols);
     execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", join(dir, "%03d.jpg"), "-vf", `scale=270:480,tile=${cols}x${rows}:padding=4:color=black`, "-frames:v", "1", "-q:v", "3", join(qa, `sheet-${A.name || "film"}.jpg`)]);
     console.log("sheet", n, "frames");
+  }
+  if (A.events) {
+    const ev = await page.evaluate(() => window.film.events());
+    mkdirSync(dirname(resolve(root, A.events)), { recursive: true }); writeFileSync(resolve(root, A.events), JSON.stringify(ev));
+    console.log("events", ev.length, "->", A.events);
   }
   if (false) {
     const bad = {};

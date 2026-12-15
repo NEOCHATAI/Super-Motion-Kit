@@ -59,7 +59,7 @@ Every film below is a top-of-funnel story we made for a real-estate agency, one 
 
 | Where they come from | Styles |
 |---|---|
-| This kit's own, as editable source | **14** |
+| This kit's own, as editable source | **15** |
 | [claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill): paintings drawn in code, offline | **83** |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion): art styles and explainer grammars (Kurzgesagt, Vox, whiteboard, 3Blue1Brown...) | **44** |
 | [bang-motion](https://github.com/bangtutorial/bang-motion): motion-designer styles | **10** |
@@ -69,7 +69,7 @@ Every film below is a top-of-funnel story we made for a real-estate agency, one 
 How we counted, what we checked ourselves and what is only a library's own claim: [`docs/STYLES.md`](docs/STYLES.md). Pixel effects, shot cards and HyperFrames blocks are building blocks and are not in the count.
 
 <details>
-<summary><b>The 14 styles that ship as source code</b> (look rules, motion grammar, sound plan, pitfalls, how to adapt)</summary>
+<summary><b>The 15 styles that ship as source code</b> (look rules, motion grammar, sound plan, pitfalls, how to adapt)</summary>
 
 | | |
 |---|---|
@@ -79,6 +79,7 @@ How we counted, what we checked ourselves and what is only a library's own claim
 | **[Retro web desktop](styles/retro-web-desktop/STYLE.md)**<br>early-2000s info shock<br><img src="styles/retro-web-desktop/preview.webp" width="260" alt="Retro web"> | **[90s anime](styles/anime-90s/STYLE.md)**<br>a story with one lead<br><img src="styles/anime-90s/preview.webp" width="260" alt="Anime"> |
 | **[Hand-drawn 2D](styles/hand-drawn-2d/STYLE.md)**<br>what-if comedy with characters<br><img src="styles/hand-drawn-2d/preview.webp" width="260" alt="Hand-drawn"> | **[Flat 2D globe](styles/flat-2d-globe/STYLE.md)**<br>scale and geography<br><img src="styles/flat-2d-globe/preview.webp" width="260" alt="Flat globe"> |
 | **[Swiss poster](styles/swiss-poster/STYLE.md)**<br>an offer and its catches<br><img src="styles/swiss-poster/preview.webp" width="260" alt="Swiss poster"> | **[Paper collage](styles/paper-collage/STYLE.md)**<br>true stories with photo evidence<br><img src="styles/paper-collage/preview.jpg" width="260" alt="Paper collage"> |
+| **[Retro story rig](styles/retro-story-rig/STYLE.md)**<br>staged history and how-it-began stories<br><img src="styles/retro-story-rig/preview.webp" width="260" alt="Retro story rig"> | |
 | **[Newsroom explainer](styles/newsroom-explainer/STYLE.md)**<br>mistakes and the fix<br><img src="styles/newsroom-explainer/preview.jpg" width="260" alt="Newsroom"> | **[Product film](styles/product-film/STYLE.md)**<br>show the product<br><img src="styles/product-film/preview.jpg" width="260" alt="Product film"> |
 
 </details>
@@ -183,7 +184,7 @@ Our own code, docs and art are [MIT](LICENSE). Third-party skills, models, fonts
 ## Layout
 ```text
 START-HERE.md  CLAUDE.md  AGENTS.md   instructions for Claude: first run, then daily work
-styles/        14 film styles as source (STYLE.md, preview); 150+ looks in total, see docs/STYLES.md
+styles/        15 film styles as source (STYLE.md, preview); 150+ looks in total, see docs/STYLES.md
 narrator/      the local narrator: licence steps, target fingerprint, top-10 shortlist tool
 docs/          funnel, hooks and story, taste, references, styles, camera/light/render, viral formats, gallery, demo
 tools/         voice, timing, mix, master, text and delivery checks

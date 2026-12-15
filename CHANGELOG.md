@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.2.0 (2026-12-15)
+- **New style: [`retro-story-rig`](styles/retro-story-rig/STYLE.md).** A small 2.5D engine for staged, vertical story films: camera keyframes with depth parallax, focus pulls, directional shutter blur, six caption systems (one-word serif, ribbon, neon, staircase, eroding dates, red 3D letters) and object-driven transitions (slit, slats, whip, fly-through). The five rules that keep every shot tied to its sentence are in `STYLE.md`. The demo draws everything in code, so it needs no pictures; `reference/story.plague.js` is a real 23-shot film for reference (its public-domain pictures are not included).
+
 ## v3.1.0 (2026-12-11)
 - **macOS support, experimental and untested on a Mac.** New `install.sh` and `tools/install.mjs` (the installer ported to Node: copy the kit, fetch pinned skills, link them, Python environment, Node packages, headless browser). The music tool now finds the right Python on macOS and Linux. START-HERE picks the installer by operating system. VoiceStudio ships Mac builds; ACE-Step on a Mac is untested.
 

@@ -1,0 +1,27 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>html,body{margin:0;background:#000}canvas{display:block;width:540px;height:960px}</style>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="rig.js"></script>
+<script src="story.js"></script>
+<script>
+const canvas = document.getElementById('c');
+const out = canvas.getContext('2d', { alpha: false });
+const work = document.createElement('canvas'); work.width = W; work.height = H;
+const wc = work.getContext('2d', { alpha: false });
+window.ready = boot(ASSETS, FONTS).then(() => true);
+// one finished frame at time t: n sub-instants averaged over the shutter
+window.paint = t => {
+  const { n, shutter } = blurPlan(t);
+  for (let i = 0; i < n; i++) {
+    const tt = t + (n > 1 ? (i / (n - 1) - 0.5) * shutter : 0);
+    drawFrame(tt, wc);
+    out.globalAlpha = 1 / (i + 1);
+    out.drawImage(work, 0, 0);
+  }
+  out.globalAlpha = 1;
+  T = t; finish(out);
+};
+window.frame = (t, type, q) => { window.paint(t); return canvas.toDataURL(type || 'image/jpeg', q || 0.93); };
+window.hits = () => hitList();
+</script>

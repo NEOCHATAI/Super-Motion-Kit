@@ -8,7 +8,8 @@ Our own code, docs, drawn art and preview images: **MIT** ([LICENSE](LICENSE)). 
 ## Included files that carry another licence
 | What | Licence | Where |
 |---|---|---|
-| Archivo Black, Caveat, Space Mono, Inter, Anton, JetBrains Mono fonts | SIL OFL 1.1 | `styles/*/**/fonts/`, licence text beside them |
+| Archivo Black, Caveat, Space Mono, Inter, Anton, JetBrains Mono, Playfair Display fonts | SIL OFL 1.1 | `styles/*/**/fonts/`, licence text beside them |
+| Special Elite font | Apache-2.0 | `styles/retro-story-rig/assets/fonts/`, see `NOTICE.md` there |
 | Demo film (picture, ACE-Step music bed, CC0 Kenney foley; **no voice**) and the `preview.webp` loops | MIT for our picture and music; foley is CC0 (see `docs/demo/README.md`) | `docs/demo/`, `styles/*/preview.webp` |
 | Product-film shots adapted from video-shotcraft | Apache-2.0 | `styles/product-film/NOTICE.md` |
 

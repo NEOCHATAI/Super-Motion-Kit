@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000}canvas{display:block;width:1080px;height:1920px}</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+</head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { createFilm, DUR, SHOTS } from "./film.js";
+const canvas = document.getElementById("c");
+const film = await createFilm(canvas);
+window.film = film; window.DUR = DUR; window.SHOTS = SHOTS.map(({ id, a, b }) => ({ id, a, b }));
+window.frame = (t, o, fmt = "image/jpeg", q = 0.95) => { film.draw(t, o); return canvas.toDataURL(fmt, q); };
+window.ready = true;
+</script></body></html>

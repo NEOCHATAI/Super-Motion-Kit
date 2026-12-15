@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.3.0 (2026-12-15)
+- **New style: [`brick-stop-motion`](styles/brick-stop-motion/STYLE.md).** Nostalgic toy-brick stop-motion for explainers and paradoxes: glossy studded bricks that drop in and fly between places on twos, a block character with four faces, stud-mosaic lettering (a 5 x 7 pixel font, any text), reusable props, and a depth-of-field studio that makes the set read as a tabletop miniature. The demo tells the ship-of-Theseus paradox in bricks (a red house is swapped brick by brick for blue, then rebuilt from the old bricks). Everything is our own geometry; the style page explains why not to use a toy company's name or designs. `tools/vendor_libs.mjs` now also vendors three.js for this style.
+
 ## v3.2.0 (2026-12-15)
 - **New style: [`retro-story-rig`](styles/retro-story-rig/STYLE.md).** A small 2.5D engine for staged, vertical story films: camera keyframes with depth parallax, focus pulls, directional shutter blur, six caption systems (one-word serif, ribbon, neon, staircase, eroding dates, red 3D letters) and object-driven transitions (slit, slats, whip, fly-through). The five rules that keep every shot tied to its sentence are in `STYLE.md`. The demo draws everything in code, so it needs no pictures; `reference/story.plague.js` is a real 23-shot film for reference (its public-domain pictures are not included).
 

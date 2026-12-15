@@ -15,4 +15,10 @@ const vendor = path.join(styles, "clay-3d/engine/vendor");
 copy("three/build/three.module.js", path.join(vendor, "three.module.js"));
 if (fs.existsSync(path.join(nm, "three/build/three.core.js"))) copy("three/build/three.core.js", path.join(vendor, "three.core.js"));
 copy("three/examples/jsm/utils", path.join(vendor, "addons/utils"));
+// the brick stop-motion style: three.js, the rounded-box geometry and the geometry utils
+const brickVendor = path.join(styles, "brick-stop-motion/engine/vendor");
+copy("three/build/three.module.js", path.join(brickVendor, "three.module.js"));
+if (fs.existsSync(path.join(nm, "three/build/three.core.js"))) copy("three/build/three.core.js", path.join(brickVendor, "three.core.js"));
+copy("three/examples/jsm/utils", path.join(brickVendor, "addons/utils"));
+copy("three/examples/jsm/geometries/RoundedBoxGeometry.js", path.join(brickVendor, "addons/geometries/RoundedBoxGeometry.js"));
 console.log("libraries copied into styles/");

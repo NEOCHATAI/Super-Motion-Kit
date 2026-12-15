@@ -26,7 +26,7 @@ Settings are in `kit.config.json` (git-ignored). Never write keys, tokens, sign-
 6. **Picture** built to the word timings. Make a contact sheet, look at it, run the reference loop (PLAYBOOK 6).
 7. **Text check:** `tools/text_bounds.mjs` or the style's check.
 8. **Music:** `ace-music` (original bed, longer than the film) and `beat-map`.
-9. **Effects** and mix: the style's mix script or `tools/mix.py`. See `sound/SOUND-DESIGN.md`.
+9. **Effects** and mix: the style's mix script or `tools/mix.py`. Recorded sounds from the packs, not code-made ones; a grown-up music bed (lo-fi, light jazz, a simple beat). See `sound/SOUND-DESIGN.md`.
 10. **Render** at 60 fps. One heavy render at a time.
 11. `tools/finish.py`, then `tools/check_delivery.py ... --voice`. Fix every FAIL.
 12. Write `caption.txt` (AI disclosure, credits). `tools/deliver.py` into `FINAL VIDEOS\TOFU|MOFU|BOFU`.

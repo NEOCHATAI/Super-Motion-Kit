@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.3.2 (2026-12-15)
+- **Brick stop-motion sound is all recorded now.** `audio/prep_sfx.py` cuts the snaps, a plastic rattle and the one-shots out of the recorded packs (no code-made effects); the music guidance changed from toy-box to grown-up (lo-fi jazz or a simple intriguing groove). The sound rules in `sound/SOUND-DESIGN.md` and `CLAUDE.md` now say the same for every style: recorded sounds in a finished film, code-made ones only as placeholders; music is a style, not a mood.
+
 ## v3.3.1 (2026-12-15)
 - **Brick stop-motion now has sound design.** The engine exports every brick seat, lift and landing (`node engine/render.mjs --events`), `audio/build_cues.py` turns them into plastic clicks, knocks, a pile clatter, ticks per mosaic letter, whooshes, a thud and a chime, and `tools/mix.py` + `tools/finish.py` master it. No narrator needed.
 

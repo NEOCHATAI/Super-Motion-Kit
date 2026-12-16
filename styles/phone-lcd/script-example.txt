@@ -1,0 +1,11 @@
+"Your plant texted you" (the demo in demo.py), about 13 s
+
+0.0   YOUR PLANT TEXTED YOU            frame 0 is the thumbnail
+2.3   HI! IT'S BEEN NINE DAYS.
+5.7   THE CACTUS SAYS THIS IS NORMAL.  battery drops, leaves droop
+9.1   OH. WATER. THANK YOU.            leaves lift, rain
+
+The longer shape, for a 45 to 55 s film: an object texts its owner over many days.
+hook (who texted) -> happy first message -> the owner's thin reply -> three messages, each worse ->
+a break from the screen (a game, a call) -> one punchline -> the fix as a scrolling menu worth saving ->
+happy again -> "send this to someone who ..." -> back to the first screen so it loops.

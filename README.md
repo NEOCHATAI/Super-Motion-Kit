@@ -59,7 +59,7 @@ Every film below is a top-of-funnel story we made for a real-estate agency, one 
 
 | Where they come from | Styles |
 |---|---|
-| This kit's own, as editable source | **16** |
+| This kit's own, as editable source | **17** |
 | [claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill): paintings drawn in code, offline | **83** |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion): art styles and explainer grammars (Kurzgesagt, Vox, whiteboard, 3Blue1Brown...) | **44** |
 | [bang-motion](https://github.com/bangtutorial/bang-motion): motion-designer styles | **10** |
@@ -69,7 +69,7 @@ Every film below is a top-of-funnel story we made for a real-estate agency, one 
 How we counted, what we checked ourselves and what is only a library's own claim: [`docs/STYLES.md`](docs/STYLES.md). Pixel effects, shot cards and HyperFrames blocks are building blocks and are not in the count.
 
 <details>
-<summary><b>The 16 styles that ship as source code</b> (look rules, motion grammar, sound plan, pitfalls, how to adapt)</summary>
+<summary><b>The 17 styles that ship as source code</b> (look rules, motion grammar, sound plan, pitfalls, how to adapt)</summary>
 
 | | |
 |---|---|
@@ -81,6 +81,7 @@ How we counted, what we checked ourselves and what is only a library's own claim
 | **[Swiss poster](styles/swiss-poster/STYLE.md)**<br>an offer and its catches<br><img src="styles/swiss-poster/preview.webp" width="260" alt="Swiss poster"> | **[Paper collage](styles/paper-collage/STYLE.md)**<br>true stories with photo evidence<br><img src="styles/paper-collage/preview.jpg" width="260" alt="Paper collage"> |
 | **[Retro story rig](styles/retro-story-rig/STYLE.md)**<br>staged history and how-it-began stories<br><img src="styles/retro-story-rig/preview.webp" width="260" alt="Retro story rig"> | **[Brick stop-motion 3D](styles/brick-stop-motion/STYLE.md)**<br>paradoxes and explainers you can build<br><img src="styles/brick-stop-motion/preview.webp" width="260" alt="Brick stop-motion 3D"> |
 | **[Newsroom explainer](styles/newsroom-explainer/STYLE.md)**<br>mistakes and the fix<br><img src="styles/newsroom-explainer/preview.jpg" width="260" alt="Newsroom"> | **[Product film](styles/product-film/STYLE.md)**<br>show the product<br><img src="styles/product-film/preview.jpg" width="260" alt="Product film"> |
+| **[Old-phone LCD](styles/phone-lcd/STYLE.md)**<br>stories told as text messages<br><img src="styles/phone-lcd/preview.webp" width="260" alt="Old-phone LCD"> | |
 
 </details>
 

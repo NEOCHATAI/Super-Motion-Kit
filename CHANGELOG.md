@@ -1,5 +1,9 @@
 # Changelog
 
+## v3.4.0 (2026-12-16)
+- **New style: [`phone-lcd`](styles/phone-lcd/STYLE.md).** A two-colour old-phone screen: stories told as text messages, drawn in code with its own 5 x 7 bitmap font (no font files), plus `lcd.py`, which runs any clip through the same look and keeps its audio. The demo ("Your plant texted you") writes its own cue list for `tools/mix.py`.
+- `docs/REFERENCES.md`: where to get free display fonts and collage textures, with the licence limits that matter (nothing from those sites is stored in this repository).
+
 ## v3.3.2 (2026-12-15)
 - **Brick stop-motion sound is all recorded now.** `audio/prep_sfx.py` cuts the snaps, a plastic rattle and the one-shots out of the recorded packs (no code-made effects); the music guidance changed from toy-box to grown-up (lo-fi jazz or a simple intriguing groove). The sound rules in `sound/SOUND-DESIGN.md` and `CLAUDE.md` now say the same for every style: recorded sounds in a finished film, code-made ones only as placeholders; music is a style, not a mood.
 

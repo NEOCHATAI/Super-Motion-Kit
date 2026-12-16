@@ -199,3 +199,17 @@ Fetched read-only into `third_party/` at the commits pinned in `skills.lock.json
 | reanimate | https://github.com/NiazMorshed2007/reanimate | MIT | Records an animation, rebuilds it in code, films the copy and compares, 2 to 5 rounds | Needs Bun; its README does not list Windows as tested. Not wired in |
 | WhisperX | https://github.com/m-bain/whisperX | BSD-2-Clause | Word-level forced alignment (wav2vec2): exact start and end of every spoken word, used by `skills/launch-craft`. **Tested:** it fixed a cue that older word timings had placed half a second early | Installed separately with pip (about 3 GB with PyTorch); the kit asks first |
 
+---
+
+## 14. Free fonts and collage textures (added 2026-12-16)
+Nothing from these is stored in this repository. Download what you need yourself and keep each licence file with the files.
+
+| Name | URL | Licence | Good for | Watch out |
+|---|---|---|---|---|
+| Uncut | https://uncut.wtf | per font (mostly SIL OFL) | contemporary display faces | check each font's own licence |
+| Use & Modify | https://usemodify.com | per font | free faces with character | check each font's own licence |
+| Free Faces | https://freefaces.gallery | per font; the gallery links to each source | browsing by style | "free" on a gallery is not a licence: open the source |
+| Instrument Serif | https://github.com/google/fonts/tree/main/ofl/instrumentserif | SIL OFL 1.1 | elegant editorial headlines | |
+| Montagu Slab | https://github.com/google/fonts/tree/main/ofl/montaguslab | SIL OFL 1.1 | editorial explainer headlines and labels (variable weight and optical size) | |
+| Resource Boy | https://resourceboy.com | packs marked "Exclusive": free in finished personal and commercial work, no credit | torn paper, cardboard, packing tape, hand-drawn arrows for collage styles | **the files may not be redistributed or uploaded to any repository.** Keep them out of your project's git. Some packs are over 1 GB |
+| BBC Sound Effects | https://sound-effects.bbcrewind.co.uk | RemArc: personal, research and education only | listening and study | **not for marketing or any commercial film** |

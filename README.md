@@ -37,6 +37,8 @@ That is the whole instruction. The repository is a **pre-prompted skill pack**: 
 5. **Optionally hunts trending references** on Instagram and TikTok in *your own signed-in browser* (read-only, [`skills/trend-hunt`](skills/trend-hunt/SKILL.md)).
 6. **Makes your first film.**
 
+Not sure which look? Type **`/videostyles`** in Claude Code: it sends a page that shows every main style with a preview, a search box and a copy-able request for each. The same page is in [`skills/videostyles/videostyles.html`](skills/videostyles/videostyles.html) and works offline.
+
 Prefer a classic install? On Windows, `powershell -ExecutionPolicy Bypass -File .\install.ps1 -Dir D:\super-motion` does the machine setup without the conversation; on a Mac (experimental), `bash install.sh --dir ~/super-motion`. [`install.ps1`](install.ps1) is short; read it first.
 
 ---
@@ -48,7 +50,8 @@ Every film below is a top-of-funnel story we made for a real-estate agency, one 
 <table>
 <tr><td align="center" width="14%"><img src="docs/gallery/clay.webp" width="118" alt="Clay stop-motion 3D: A house that grows 1% a day"><br><sub><b>Clay stop-motion 3D</b></sub></td><td align="center" width="14%"><img src="docs/gallery/vox-collage.webp" width="118" alt="Vox paper collage: In Japan, your house is worth zero"><br><sub><b>Vox paper collage</b></sub></td><td align="center" width="14%"><img src="docs/gallery/hand-drawn.webp" width="118" alt="Hand-drawn 2D: What if every house told the truth"><br><sub><b>Hand-drawn 2D</b></sub></td><td align="center" width="14%"><img src="docs/gallery/cartoon-3d.webp" width="118" alt="3D cartoon world: A million likes, a million guests"><br><sub><b>3D cartoon world</b></sub></td><td align="center" width="14%"><img src="docs/gallery/anime-90s.webp" width="118" alt="90s anime: What if nobody could see your house"><br><sub><b>90s anime</b></sub></td><td align="center" width="14%"><img src="docs/gallery/flat-globe.webp" width="118" alt="Flat 2D globe: 8 billion people in one city"><br><sub><b>Flat 2D globe</b></sub></td><td align="center" width="14%"><img src="docs/gallery/swiss-poster.webp" width="118" alt="Swiss poster: A Swiss village pays you to move in"><br><sub><b>Swiss poster</b></sub></td></tr>
 <tr><td align="center" width="14%"><img src="docs/gallery/retro-web.webp" width="118" alt="Early-2000s web: A whole town sold online"><br><sub><b>Early-2000s web</b></sub></td><td align="center" width="14%"><img src="docs/gallery/split-flap.webp" width="118" alt="Airport split-flap: Your house moves city every night"><br><sub><b>Airport split-flap</b></sub></td><td align="center" width="14%"><img src="docs/gallery/pixel-art.webp" width="118" alt="Pixel art: What if your house levelled up daily"><br><sub><b>Pixel art</b></sub></td><td align="center" width="14%"><img src="docs/gallery/travel-poster.webp" width="118" alt="Travel-poster print: The seller outlived the buyer"><br><sub><b>Travel-poster print</b></sub></td><td align="center" width="14%"><img src="docs/gallery/tilt-shift.webp" width="118" alt="Tilt-shift 3D miniature: A house that doubles every second"><br><sub><b>Tilt-shift 3D miniature</b></sub></td><td align="center" width="14%"><img src="docs/gallery/pop-art.webp" width="118" alt="Pop-art halftone: A house costs $1 per square inch"><br><sub><b>Pop-art halftone</b></sub></td><td align="center" width="14%"><img src="docs/gallery/toy-blocks.webp" width="118" alt="Toy-block 3D world: A room for every complaint"><br><sub><b>Toy-block 3D world</b></sub></td></tr>
-<tr><td align="center" width="14%"><img src="docs/gallery/isometric-build.webp" width="118" alt="Isometric build: A house, one brick a day"><br><sub><b>Isometric build</b></sub></td><td align="center" width="14%"><img src="docs/gallery/topographic.webp" width="118" alt="Topographic map: A whole city is being moved"><br><sub><b>Topographic map</b></sub></td><td align="center" width="14%"><img src="docs/gallery/voxel.webp" width="118" alt="Voxel street: Sell, then buy next door"><br><sub><b>Voxel street</b></sub></td><td align="center" width="14%"><img src="docs/gallery/blueprint.webp" width="118" alt="Blueprint line draw: The narrowest house in the world"><br><sub><b>Blueprint line draw</b></sub></td><td align="center" width="14%"><img src="docs/gallery/watercolor.webp" width="118" alt="Watercolor and ink: What if your house remembered"><br><sub><b>Watercolor and ink</b></sub></td><td align="center" width="14%"><img src="docs/gallery/felt-theatre.webp" width="118" alt="Felt puppet theatre: What if rent was paid in compliments"><br><sub><b>Felt puppet theatre</b></sub></td><td align="center" width="14%"><img src="docs/gallery/more.png" width="118" alt="and many more styles"><br><sub><b>And many more</b></sub></td></tr>
+<tr><td align="center" width="14%"><img src="docs/gallery/isometric-build.webp" width="118" alt="Isometric build: A house, one brick a day"><br><sub><b>Isometric build</b></sub></td><td align="center" width="14%"><img src="docs/gallery/topographic.webp" width="118" alt="Topographic map: A whole city is being moved"><br><sub><b>Topographic map</b></sub></td><td align="center" width="14%"><img src="docs/gallery/voxel.webp" width="118" alt="Voxel street: Sell, then buy next door"><br><sub><b>Voxel street</b></sub></td><td align="center" width="14%"><img src="docs/gallery/blueprint.webp" width="118" alt="Blueprint line draw: The narrowest house in the world"><br><sub><b>Blueprint line draw</b></sub></td><td align="center" width="14%"><img src="docs/gallery/watercolor.webp" width="118" alt="Watercolor and ink: What if your house remembered"><br><sub><b>Watercolor and ink</b></sub></td><td align="center" width="14%"><img src="docs/gallery/felt-theatre.webp" width="118" alt="Felt puppet theatre: What if rent was paid in compliments"><br><sub><b>Felt puppet theatre</b></sub></td></tr>
+<tr><td align="center" width="14%"><img src="docs/gallery/phone-lcd.webp" width="118" alt="Old-phone LCD: Your listing texted you"><br><sub><b>Old-phone LCD</b></sub></td><td align="center" width="14%"><img src="docs/gallery/more.png" width="118" alt="and many more styles"><br><sub><b>And many more</b></sub></td></tr>
 </table>
 
 <sub>Photo credits for the two loops that use photographs: [`docs/gallery/CREDITS.md`](docs/gallery/CREDITS.md). Each film has its own sourced script.</sub>
@@ -63,7 +66,8 @@ Every film below is a top-of-funnel story we made for a real-estate agency, one 
 | [claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill): paintings drawn in code, offline | **83** |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion): art styles and explainer grammars (Kurzgesagt, Vox, whiteboard, 3Blue1Brown...) | **44** |
 | [bang-motion](https://github.com/bangtutorial/bang-motion): motion-designer styles | **10** |
-| **Distinct looks** | **150+** |
+| [explainer-video](https://github.com/doorlessai/explainer-video) through our `explainer-studio` skill: 3D maps, science cutaways, data posters, product reveals, drawn in code | **132** templates (not de-duplicated against the rows above) |
+| **Distinct looks** | **150+** (154 counted) |
 | **Counting variations** (bang-motion's 10 styles x 19 concepts and more) | **300+** |
 
 How we counted, what we checked ourselves and what is only a library's own claim: [`docs/STYLES.md`](docs/STYLES.md). Pixel effects, shot cards and HyperFrames blocks are building blocks and are not in the count.
@@ -153,6 +157,8 @@ Most AI voiceovers sound like AI. Ours is a locally designed voice, locked as a 
 | Top and middle of funnel | **claude-drawing-skill** | 83 painting styles drawn in code only (offline, same seed gives the same picture, every stage can be saved for a draw-on reveal) |
 | | **bang-motion** | a motion-designer skill: a style brief, 19 concepts, 10 styles, one HTML page rendered to video |
 | | **huashu-art-motion** | 35 art-style recipes and 9 explainer styles, reference-film breakdown and QA scripts |
+| | **explainer-studio** (our skill) over doorlessai/explainer-video | 132 code-drawn explainer templates (maps, cutaways, data posters, reveals) in 16:9 or 9:16, with an automatic text-overlap check. We use its picture and render and replace its sound, voice and promotions with this kit's rules |
+| | motion-graphics-skills, gsap-skills, motion-design-skill | brand and taste interview (`brand-intake`, writes a `MOTION.md`), turning a reference reel into a scene plan (`reference-to-motion`), GSAP timeline and plugin guidance, a motion-design skill from LottieFiles |
 | | vox-director (read only) | the Vox paper-collage look; its own pipeline needs a paid cloud API, which this kit does not use |
 | Launch, brand and bottom of funnel | **launch-craft** (our skill) | exact word timing with WhisperX, a measured check of the finished film (cut-to-sound sync, motion, empty frames, end hold, loudness), brand capture from a site, a reading list |
 | | motionmaxxing, cinetic, reanimate (read only) | the craft laws and measured motion data behind launch-craft; ideas for a Remotion motion library and for recreating a reference animation |
@@ -185,11 +191,11 @@ Our own code, docs and art are [MIT](LICENSE). Third-party skills, models, fonts
 ## Layout
 ```text
 START-HERE.md  CLAUDE.md  AGENTS.md   instructions for Claude: first run, then daily work
-styles/        16 film styles as source (STYLE.md, preview); 150+ looks in total, see docs/STYLES.md
+styles/        17 film styles as source (STYLE.md, preview); 150+ looks in total, see docs/STYLES.md
 narrator/      the local narrator: licence steps, target fingerprint, top-10 shortlist tool
 docs/          funnel, hooks and story, taste, references, styles, camera/light/render, viral formats, gallery, demo
 tools/         voice, timing, mix, master, text and delivery checks
-skills/        our own skills: beat-map, ace-music, launch-film, launch-craft, trend-hunt, niche-adapter
+skills/        our own skills: beat-map, ace-music, launch-film, launch-craft, trend-hunt, niche-adapter, explainer-studio, videostyles
 sound/         where effects come from, sound rules, cue vocabulary
 PLAYBOOK.md  ELEVENLABS.md  LICENSES.md  CHANGELOG.md  install.ps1  install-skills.ps1  install.sh  skills.lock.json
 ```

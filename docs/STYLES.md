@@ -8,8 +8,11 @@
 | **[claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill)** | **83** painting styles (ink wash, oil, watercolour, anime, comic, linocut, stained glass, VHS...) | its README and `docs/STYLES.md` list 83; 88 example scripts ship with it | yes: 83 rows read, one example rendered |
 | **[huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)** | **35 art styles + 9 explainer grammars** (Kurzgesagt, Vox, whiteboard, 3Blue1Brown, storytime, kinetic type, keynote, finance chart...) | its README says "35 art styles" and, once, "36"; we use the lower number | README only |
 | **[bang-motion](https://github.com/bangtutorial/bang-motion)** | **10 styles** (grainy gradient, poster colour-block, product tour, flat vector, flat pop with photos, continuous action, visual journalism, white catalogue, vintage sketch, cartoon collage...) | its README | README only |
-| **Total distinct looks** | **17 + 83 + 44 + 10 = 154** | | |
+| **[explainer-video](https://github.com/doorlessai/explainer-video)** (through our `explainer-studio` skill) | **132** deterministic templates in 8 categories | `styles/*/style.json` counted: 132 files | yes, folders and `style.json` counted; one rendered and QA-checked |
+| **Total distinct looks** | **17 + 83 + 44 + 10 = 154** (without the row above) | | |
 | **With variations** | **17 + 83 + 44 + 190 = 334** | bang-motion pairs its 10 styles with 19 concepts (10 x 19 = 190 style and concept pairings, its README); the other three are counted once | |
+
+With the 132 explainer templates the list has **286** entries, but we did **not** de-duplicate them: several imitate the same kinds of channel look as huashu-art-motion's explainer grammars, so the headline stays "150+" distinct looks.
 
 So the headline is "150+" for styles and "300+" with variations. Pixel effects (244 in pixelfx), shot cards (124 in video-shotcraft) and the 450 HyperFrames blocks are building blocks, not styles, and are **not** in the count.
 

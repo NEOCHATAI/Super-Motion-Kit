@@ -33,6 +33,10 @@ Our own code, docs, drawn art and preview images: **MIT** ([LICENSE](LICENSE)). 
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Apache-2.0; **bundles GSAP (GreenSock no-charge licence, not open source)** | read only; used by launch-craft |
 | [cinetic](https://github.com/Leonxlnx/cinetic) | MIT | read only; builds on Remotion |
 | [reanimate](https://github.com/NiazMorshed2007/reanimate) | MIT | read only |
+| [explainer-video](https://github.com/doorlessai/explainer-video) | MIT (code only) | engine for `explainer-studio`: picture, QA and render. Its own skill is not linked (it promotes paid services); its sound and voice are not used |
+| [motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | MIT | only `brand-intake` and `reference-to-motion` are linked |
+| [gsap-skills](https://github.com/greensock/gsap-skills) | MIT; **GSAP the library has the GreenSock no-charge licence (not open source)** | optional extra |
+| [motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | MIT | optional extra |
 | [WhisperX](https://github.com/m-bain/whisperX) | BSD-2-Clause | installed separately with pip |
 
 ## Libraries and apps

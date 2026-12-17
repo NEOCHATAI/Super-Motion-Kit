@@ -62,7 +62,7 @@ Show `docs/FUNNEL.md` and the demo in `docs/demo/`. Propose 10 top, 5 middle and
 Ask: "Do you want me to look at what is trending on Instagram and TikTok in your niche, to find new formats and references?" If yes, follow `skills/trend-hunt/SKILL.md` exactly: **the user signs in themselves** in their own browser; you only read public feeds and reels; you never like, follow, comment, post or message; you stop at any captcha or login wall; you save short notes, never other people's videos. Say that platform terms may limit automated browsing and let them decide.
 
 ## Step 8: make the first film
-Pick one idea. Choose a style from `styles/` (each idea gets a different look; see the style table in `README.md`). Read `PLAYBOOK.md`, `docs/TASTE.md` and `docs/HOOKS-AND-STORY.md`, then follow the pipeline in `CLAUDE.md`. Show the script before spending any credits. Look at every frame before you show it. When done, give the film, its caption (AI disclosure and credits) and an honest list of what is weak.
+Pick one idea. Choose a style from `styles/` (each idea gets a different look; run the `videostyles` skill to show the user a page of every style, or see the style table in `README.md`). Read `PLAYBOOK.md`, `docs/TASTE.md` and `docs/HOOKS-AND-STORY.md`, then follow the pipeline in `CLAUDE.md`. Show the script before spending any credits. Look at every frame before you show it. When done, give the film, its caption (AI disclosure and credits) and an honest list of what is weak.
 
 ## When setup is finished
 Write `"firstRunDone": true` into `kit.config.json` so you do not repeat this file next time. From then on `CLAUDE.md` is your working guide.

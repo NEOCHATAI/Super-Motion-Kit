@@ -10,7 +10,7 @@ You are making vertical 1080p, 60 fps short films in code: story-driven motion g
 | `styles/<name>/` | A finished film as source. Read its `STYLE.md` first |
 | `projects/<film>/` | Your films. Copy a style folder here; never edit `styles/` for a new film |
 | `tools/` | Voice, timing, mix, master, checks. Python is `.venv\Scripts\python.exe` on Windows, `.venv/bin/python` on macOS and Linux (macOS is experimental) |
-| `skills/` | Own skills: `beat-map`, `ace-music`, `launch-film`, `launch-craft` (QA and timing layer for launch, brand and bottom-of-funnel films), `trend-hunt`, `niche-adapter` (third-party ones are linked in `.claude/skills`) |
+| `skills/` | Own skills: `beat-map`, `ace-music`, `launch-film`, `launch-craft` (QA and timing layer for launch, brand and bottom-of-funnel films), `trend-hunt`, `niche-adapter`, `explainer-studio` (the 132 code-drawn templates; our rules replace the engine's sound, voice and promotions), `videostyles` (the `/videostyles` style browser) (third-party ones are linked in `.claude/skills`) |
 | `sound/` | Where effects come from and how to use them |
 | `narrator/` | The local narrator: licence steps, target voice fingerprint, the top-10 shortlist tool |
 | `docs/` | Funnel, hooks and story, taste (the maker's feedback, append-only), references, camera/light/render, viral formats, trend notes |

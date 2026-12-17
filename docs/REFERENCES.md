@@ -213,3 +213,19 @@ Nothing from these is stored in this repository. Download what you need yourself
 | Montagu Slab | https://github.com/google/fonts/tree/main/ofl/montaguslab | SIL OFL 1.1 | editorial explainer headlines and labels (variable weight and optical size) | |
 | Resource Boy | https://resourceboy.com | packs marked "Exclusive": free in finished personal and commercial work, no credit | torn paper, cardboard, packing tape, hand-drawn arrows for collage styles | **the files may not be redistributed or uploaded to any repository.** Keep them out of your project's git. Some packs are over 1 GB |
 | BBC Sound Effects | https://sound-effects.bbcrewind.co.uk | RemArc: personal, research and education only | listening and study | **not for marketing or any commercial film** |
+
+## 15. Explainer engine and motion-skill libraries (added 2026-12-17)
+Fetched read-only at pinned commits (group "extras" in `skills.lock.json`). Nothing of them is stored here except the short catalog our `explainer-studio` skill generates (slug, title, category, one "best for" line).
+
+| Name | URL | Licence | Good for | Watch out |
+|---|---|---|---|---|
+| explainer-video (doorlessai) | https://github.com/doorlessai/explainer-video | MIT (code); looks imitate named YouTube channels | 132 deterministic Three.js and Canvas templates, a text-overlap check (`readcheck`) and a headless render, 16:9 and 9:16 | About 11 days old at the pinned commit (2026-12-17) with a very fast star count: not audited by us beyond reading its network calls. **Its agent skill and docs tell the agent to promote two paid services with referral links**, so that skill is not linked; its code-made effects, music beds and online voice (`edge-tts`, a paid TTS adapter) are not used. Our wrapper: `skills/explainer-studio` |
+| motion-graphics-skills (charlie947) | https://github.com/charlie947/motion-graphics-skills | MIT | `brand-intake` (interview that writes `brand.md` and `MOTION.md`), `reference-to-motion` (a reference reel to a scene plan) | `brand-intake` adds a block to the user's `CLAUDE.md`: Claude asks first. Only these two of its 15 skills are linked; the rest overlap `launch-film` |
+| gsap-skills (GreenSock) | https://github.com/greensock/gsap-skills | MIT for the skills | GSAP core, timeline, plugin, performance and utility guidance | GSAP itself keeps the GreenSock no-charge licence (not open source) |
+| motion-design-skill (LottieFiles) | https://github.com/LottieFiles/motion-design-skill | MIT | a motion-design skill with export notes | |
+
+Looked at and **not added**, on purpose:
+- remotion-dev/skills: no licence file at the repository root when we checked (Remotion's own licence has limits for larger companies). Two kit styles already use Remotion; read its licence yourself first.
+- Mirli (soundbox) and ZzFX: they write sound effects in code. The kit's rule is recorded sounds in a finished film (`sound/SOUND-DESIGN.md`); code-made ones are placeholders only.
+- Iconify (200,000+ icons): the licence differs per icon set and many brand logos are trademarks. Read the set's licence before use; nothing from it is stored here.
+- Fontshare (https://www.fontshare.com): free for commercial use under its own licence. Download from the source and do not redistribute the font files.
